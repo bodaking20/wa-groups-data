@@ -1,0 +1,38 @@
+name: crawl
+
+on:
+  schedule:
+    - cron: "17 3,9,15,21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Discover new links
+        run: python3 tools/discover_arabic.py 12
+        continue-on-error: true
+
+      - name: Verify links
+        run: |
+          python3 tools/crawl.py --max-discover 0 --max-check 140 --min-gap 2.6 --state tools/data/state.json --out docs/catalog.json \
+            --prefer groupswhatsapplinks,whatsapsgrouplinks,groupsmarkets,groupslinks,whtgrouplinks
+        continue-on-error: true
+
+      - name: Commit catalog
+        run: |
+          git config user.name "catalog-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/catalog.json tools/data/state.json
+          git diff --staged --quiet || git commit -m "catalog: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
