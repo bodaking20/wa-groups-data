@@ -1,0 +1,145 @@
+{
+ "version": 1796851104,
+ "updated": "2026-12-09T21:18:24Z",
+ "counts": {
+  "clothes": 12,
+  "wholesale": 6,
+  "jobs": 1
+ },
+ "total": 19,
+ "groups": [
+  {
+   "code": "E5khdMm7A9nLWyJfHFAJJD",
+   "name": "جروب ملابس وشنط حريمي",
+   "cat": "clothes",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "KrmiFthZ3uG89WVnUW6MvN",
+   "name": "Brand Store Accessories & bags",
+   "cat": "clothes",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "KrtVOZnJ3kr771Q28IhoxA",
+   "name": "جرد الفوري براند ستور",
+   "cat": "wholesale",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "LB2TK2OwpFmDEW021lzgz8",
+   "name": "استفسارات مكتب بلو بيري براند ستور",
+   "cat": "wholesale",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "LfHR126Rpf01s4tx9YfYLW",
+   "name": "جروب عملاء هدوم ستور",
+   "cat": "clothes",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "BE01I4AnqD7DDDSlw3BTRt",
+   "name": "حجز براند ستور",
+   "cat": "wholesale",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "Islm9Ge5F7V9jTGZByWWfe",
+   "name": "HoDoM.StorE",
+   "cat": "clothes",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "JBwvCHWkG7d6Mj7Hdqhntr",
+   "name": "ShOp With Smile",
+   "cat": "clothes",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "KgeYIfl5TnzEjizoHcR5GF",
+   "name": "The Mahi's Store",
+   "cat": "clothes",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "DQlOg24zu9X3LCy6DiZHcO",
+   "name": "MM Collection",
+   "cat": "clothes",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "DKclvMSLRXP94isIAc3T9T",
+   "name": "Goodluck collection",
+   "cat": "clothes",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "L6fI5jH7XfSDinmmTRBkOH",
+   "name": "Fashion hub",
+   "cat": "clothes",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "KFCmyFbwP5TFOpaALfWLyz",
+   "name": "Hare Krishna collection",
+   "cat": "clothes",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "JeKBbx1OziKHBANL0JwNZD",
+   "name": "VAKRATUNDA COLLECTION'S",
+   "cat": "clothes",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "DgTdMpoguGi9Qd4o2kKRUP",
+   "name": "Dubai Fashion & Creative Community",
+   "cat": "clothes",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "GWIVKInZyxcB795o7HTAzH",
+   "name": "Jamaica مكتب جملة",
+   "cat": "wholesale",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "K2zA1ObqWs57zFFvvz8g5T",
+   "name": "مكتب بينكو جملة",
+   "cat": "wholesale",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "GPKb5v66JSFAdSdJMPrRly",
+   "name": "منزلي جملة من لامارك",
+   "cat": "wholesale",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  },
+  {
+   "code": "Hmcq6ZBNWP1Ewa3AgIRsDJ",
+   "name": "Job junction",
+   "cat": "jobs",
+   "verified": 1796851104,
+   "first_seen": 1796851104
+  }
+ ]
+}
