@@ -1,145 +1,180 @@
 {
- "version": 1796851104,
- "updated": "2026-12-09T21:18:24Z",
  "counts": {
-  "clothes": 12,
-  "wholesale": 6,
-  "jobs": 1
+  "jobs": 1,
+  "other": 22,
+  "sports": 1
  },
- "total": 19,
  "groups": [
   {
-   "code": "E5khdMm7A9nLWyJfHFAJJD",
-   "name": "جروب ملابس وشنط حريمي",
-   "cat": "clothes",
-   "verified": 1796851104,
-   "first_seen": 1796851104
+   "cat": "other",
+   "code": "Fco7iavCu1w6POfsYYM4cT",
+   "first_seen": 1796850657,
+   "name": "مـمقهـهێ اﺎݪبؤسساﺎء.🖤🙂",
+   "verified": 1796926638
   },
   {
-   "code": "KrmiFthZ3uG89WVnUW6MvN",
-   "name": "Brand Store Accessories & bags",
-   "cat": "clothes",
-   "verified": 1796851104,
-   "first_seen": 1796851104
+   "cat": "other",
+   "code": "FbjlAxRb7KGF13SbBzHTif",
+   "first_seen": 1796850823,
+   "name": "؏َ ـآلَمِيّ┋🤍❥︎ 𝑊𝑜𝑟𝑙𝑑𝑤𝑖𝑑𝑒 𓆪 ‏𓆩«",
+   "verified": 1796926635
   },
   {
-   "code": "KrtVOZnJ3kr771Q28IhoxA",
-   "name": "جرد الفوري براند ستور",
-   "cat": "wholesale",
-   "verified": 1796851104,
-   "first_seen": 1796851104
+   "cat": "sports",
+   "code": "FaVxcGoYBux6bXtKFIkDCB",
+   "first_seen": 1796850657,
+   "name": "Football is my life 🖤🥀",
+   "verified": 1796926632
   },
   {
-   "code": "LB2TK2OwpFmDEW021lzgz8",
-   "name": "استفسارات مكتب بلو بيري براند ستور",
-   "cat": "wholesale",
-   "verified": 1796851104,
-   "first_seen": 1796851104
+   "cat": "other",
+   "code": "FVVVdCk29gK5hKhqdVTYEH",
+   "first_seen": 1796850657,
+   "name": "Cricket blast",
+   "verified": 1796926629
   },
   {
-   "code": "LfHR126Rpf01s4tx9YfYLW",
-   "name": "جروب عملاء هدوم ستور",
-   "cat": "clothes",
-   "verified": 1796851104,
-   "first_seen": 1796851104
+   "cat": "other",
+   "code": "EvaxGiYDBqlE4VYJlzQ9AA",
+   "first_seen": 1796850649,
+   "name": "اتقو الله لعلكم تفلحون🗣️",
+   "verified": 1796926610
   },
   {
-   "code": "BE01I4AnqD7DDDSlw3BTRt",
-   "name": "حجز براند ستور",
-   "cat": "wholesale",
-   "verified": 1796851104,
-   "first_seen": 1796851104
+   "cat": "other",
+   "code": "EmjWF7rWxm00qqRYTV72oD",
+   "first_seen": 1796850813,
+   "name": "ربح من النت (بالحلال)",
+   "verified": 1796926607
   },
   {
-   "code": "Islm9Ge5F7V9jTGZByWWfe",
-   "name": "HoDoM.StorE",
-   "cat": "clothes",
-   "verified": 1796851104,
-   "first_seen": 1796851104
+   "cat": "other",
+   "code": "EiAoxBcvmWcDpAFhKMvbp1",
+   "first_seen": 1796850821,
+   "name": "♡تلآوات خـــــــآشــــــعهہ‏‏(2)♡",
+   "verified": 1796926604
   },
   {
-   "code": "JBwvCHWkG7d6Mj7Hdqhntr",
-   "name": "ShOp With Smile",
-   "cat": "clothes",
-   "verified": 1796851104,
-   "first_seen": 1796851104
+   "cat": "other",
+   "code": "EUg1Fl9qlSw4HyoCZC9zH0",
+   "first_seen": 1796850649,
+   "name": "مجموعة مفيدة🌸",
+   "verified": 1796926601
   },
   {
-   "code": "KgeYIfl5TnzEjizoHcR5GF",
-   "name": "The Mahi's Store",
-   "cat": "clothes",
-   "verified": 1796851104,
-   "first_seen": 1796851104
+   "cat": "other",
+   "code": "EPTj2xQ0R9282Plca41RZK",
+   "first_seen": 1796850657,
+   "name": "🍃اقتباسات دينيه 🌹🌹🌹",
+   "verified": 1796926598
   },
   {
-   "code": "DQlOg24zu9X3LCy6DiZHcO",
-   "name": "MM Collection",
-   "cat": "clothes",
-   "verified": 1796851104,
-   "first_seen": 1796851104
+   "cat": "other",
+   "code": "E14m7tZ8kT6Ec1wMpGZMFq",
+   "first_seen": 1796850657,
+   "name": "صفا مونديال",
+   "verified": 1796926587
   },
   {
-   "code": "DKclvMSLRXP94isIAc3T9T",
-   "name": "Goodluck collection",
-   "cat": "clothes",
-   "verified": 1796851104,
-   "first_seen": 1796851104
+   "cat": "other",
+   "code": "DrP2s3912ez687d7t3imWc",
+   "first_seen": 1796850657,
+   "name": "@_mémès_ kè",
+   "verified": 1796926583
   },
   {
-   "code": "L6fI5jH7XfSDinmmTRBkOH",
-   "name": "Fashion hub",
-   "cat": "clothes",
-   "verified": 1796851104,
-   "first_seen": 1796851104
-  },
-  {
-   "code": "KFCmyFbwP5TFOpaALfWLyz",
-   "name": "Hare Krishna collection",
-   "cat": "clothes",
-   "verified": 1796851104,
-   "first_seen": 1796851104
-  },
-  {
-   "code": "JeKBbx1OziKHBANL0JwNZD",
-   "name": "VAKRATUNDA COLLECTION'S",
-   "cat": "clothes",
-   "verified": 1796851104,
-   "first_seen": 1796851104
-  },
-  {
-   "code": "DgTdMpoguGi9Qd4o2kKRUP",
-   "name": "Dubai Fashion & Creative Community",
-   "cat": "clothes",
-   "verified": 1796851104,
-   "first_seen": 1796851104
-  },
-  {
-   "code": "GWIVKInZyxcB795o7HTAzH",
-   "name": "Jamaica مكتب جملة",
-   "cat": "wholesale",
-   "verified": 1796851104,
-   "first_seen": 1796851104
-  },
-  {
-   "code": "K2zA1ObqWs57zFFvvz8g5T",
-   "name": "مكتب بينكو جملة",
-   "cat": "wholesale",
-   "verified": 1796851104,
-   "first_seen": 1796851104
-  },
-  {
-   "code": "GPKb5v66JSFAdSdJMPrRly",
-   "name": "منزلي جملة من لامارك",
-   "cat": "wholesale",
-   "verified": 1796851104,
-   "first_seen": 1796851104
-  },
-  {
-   "code": "Hmcq6ZBNWP1Ewa3AgIRsDJ",
-   "name": "Job junction",
    "cat": "jobs",
-   "verified": 1796851104,
-   "first_seen": 1796851104
+   "code": "DiqLZviJGBL3hw5wdYXvsM",
+   "first_seen": 1796850649,
+   "name": "وظائف المملكه العربيه السعوديه",
+   "verified": 1796926577
+  },
+  {
+   "cat": "other",
+   "code": "DYZEL2Y4JfmBSvrln3knct",
+   "first_seen": 1796850649,
+   "name": "📲📡🛰📺📻 مرقب المجمعة (١٥٤)",
+   "verified": 1796926574
+  },
+  {
+   "cat": "other",
+   "code": "CjQ2aGDDb060bb3LdMBUvw",
+   "first_seen": 1796850649,
+   "name": "🤍🥀🌸",
+   "verified": 1796926562
+  },
+  {
+   "cat": "other",
+   "code": "CaWKu4VQtGFJebx6OYx7gm",
+   "first_seen": 1796850657,
+   "name": "⚜️سوق حضرموت العام للبيع والشراء المشروط ⚜️",
+   "verified": 1796926559
+  },
+  {
+   "cat": "other",
+   "code": "CaRbj11iUAs1lXlkuJCElV",
+   "first_seen": 1796850649,
+   "name": "اكسسورات",
+   "verified": 1796926556
+  },
+  {
+   "cat": "other",
+   "code": "BsYtrnoQPVbCZU2kf03A8l",
+   "first_seen": 1796850657,
+   "name": "حراج المملكة🇸🇦",
+   "verified": 1796926528
+  },
+  {
+   "cat": "other",
+   "code": "6Dml3EICXdQGWha7WqVtYU",
+   "first_seen": 1796850657,
+   "name": "👫3⃣نحو تربيه صالحه👫",
+   "verified": 1796926510
+  },
+  {
+   "cat": "other",
+   "code": "20vKKmzwTPE2VmceFA5OAl",
+   "first_seen": 1796850683,
+   "name": "🤑Avenue tous vendre(237)🤝🏽",
+   "verified": 1796850761
+  },
+  {
+   "cat": "other",
+   "code": "1eGA8sPLSwW9kinlxfnCvo",
+   "first_seen": 1796850678,
+   "name": "Winning 11",
+   "verified": 1796850757
+  },
+  {
+   "cat": "other",
+   "code": "1ZIArNCWoPrCvbA6NVH5iL",
+   "first_seen": 1796850683,
+   "name": "Tagged",
+   "verified": 1796850755
+  },
+  {
+   "cat": "other",
+   "code": "0slxsULptTFISWeLlkmCqJ",
+   "first_seen": 1796850678,
+   "name": "Dream 11 contest code",
+   "verified": 1796850752
+  },
+  {
+   "cat": "other",
+   "code": "0l3jIZ5JX2A1pRaPBtXTy8",
+   "first_seen": 1796850678,
+   "name": "🏪 AARAV CARDING STORE 🏪",
+   "verified": 1796850748
+  },
+  {
+   "cat": "other",
+   "code": "0cVcG2LeTcHF2yiMezvfP8",
+   "first_seen": 1796850683,
+   "name": "Business Growth",
+   "verified": 1796850745
   }
- ]
+ ],
+ "total": 24,
+ "updated": "2026-12-10T18:18:42Z",
+ "version": 1796926722
 }

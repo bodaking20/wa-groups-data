@@ -329,22 +329,25 @@
   "65GyRdhp8wULlPPutLqPe6": {
    "cat": null,
    "code": "65GyRdhp8wULlPPutLqPe6",
-   "fails": 0,
+   "dead_since": 1796926507,
+   "fails": 1,
    "first_seen": 1796850657,
-   "last_checked": 0,
+   "last_checked": 1796926507,
    "name": null,
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "6Dml3EICXdQGWha7WqVtYU": {
-   "cat": null,
+   "cat": "other",
    "code": "6Dml3EICXdQGWha7WqVtYU",
    "fails": 0,
    "first_seen": 1796850657,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926510,
+   "link_type": "REGULAR",
+   "name": "👫3⃣نحو تربيه صالحه👫",
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "6GA7fMbO8hKKEPx9a85bdK": {
    "cat": null,
@@ -509,22 +512,24 @@
   "9yT355eQ0i01FTpHKAfFa6": {
    "cat": null,
    "code": "9yT355eQ0i01FTpHKAfFa6",
-   "fails": 0,
+   "dead_since": 1796926513,
+   "fails": 1,
    "first_seen": 1796850657,
-   "last_checked": 0,
+   "last_checked": 1796926513,
    "name": null,
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "9yg6QC2jYOfH7LAE2nY6Rc": {
    "cat": null,
    "code": "9yg6QC2jYOfH7LAE2nY6Rc",
-   "fails": 0,
+   "dead_since": 1796926516,
+   "fails": 1,
    "first_seen": 1796850823,
-   "last_checked": 0,
+   "last_checked": 1796926516,
    "name": null,
    "source": "https://www.groupswhatsapplinks.com/2024/01/iraq-whatsapp-group-links.html",
-   "status": "new"
+   "status": "dead"
   },
   "Aw6S7iiPxloFLTmfqJzmEV": {
    "cat": null,
@@ -639,22 +644,24 @@
   "BHw0c6mrhOh9AMdhjzPPV8": {
    "cat": null,
    "code": "BHw0c6mrhOh9AMdhjzPPV8",
-   "fails": 0,
+   "dead_since": 1796926519,
+   "fails": 1,
    "first_seen": 1796850649,
-   "last_checked": 0,
+   "last_checked": 1796926519,
    "name": null,
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "dead"
   },
   "BJHjuTQAew36zX0zxbKbyc": {
    "cat": null,
    "code": "BJHjuTQAew36zX0zxbKbyc",
-   "fails": 0,
+   "dead_since": 1796926522,
+   "fails": 1,
    "first_seen": 1796850657,
-   "last_checked": 0,
+   "last_checked": 1796926522,
    "name": null,
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "BLEZ53LwACa5ZLHHWfy3gH": {
    "cat": null,
@@ -739,12 +746,13 @@
   "BbVtczIX0rSIMfBIaIcMXY": {
    "cat": null,
    "code": "BbVtczIX0rSIMfBIaIcMXY",
-   "fails": 0,
+   "dead_since": 1796926525,
+   "fails": 1,
    "first_seen": 1796850649,
-   "last_checked": 0,
+   "last_checked": 1796926525,
    "name": null,
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "dead"
   },
   "Bcl8mcBb85D7WbC3zZ03Kd": {
    "cat": null,
@@ -847,24 +855,27 @@
    "status": "new"
   },
   "BsYtrnoQPVbCZU2kf03A8l": {
-   "cat": null,
+   "cat": "other",
    "code": "BsYtrnoQPVbCZU2kf03A8l",
    "fails": 0,
    "first_seen": 1796850657,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926528,
+   "link_type": "REGULAR",
+   "name": "حراج المملكة🇸🇦",
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "BtbqJR1t9Xr0lI2zcYs2xF": {
    "cat": null,
    "code": "BtbqJR1t9Xr0lI2zcYs2xF",
-   "fails": 0,
+   "dead_since": 1796926531,
+   "fails": 1,
    "first_seen": 1796850649,
-   "last_checked": 0,
+   "last_checked": 1796926531,
    "name": null,
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "dead"
   },
   "Bw4ZYfejpCK16xVPPJ78jk": {
    "cat": null,
@@ -939,12 +950,13 @@
   "C4IKkRlozb6BDu05gT4ucP": {
    "cat": null,
    "code": "C4IKkRlozb6BDu05gT4ucP",
-   "fails": 0,
+   "dead_since": 1796926534,
+   "fails": 1,
    "first_seen": 1796850649,
-   "last_checked": 0,
+   "last_checked": 1796926534,
    "name": null,
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "dead"
   },
   "C4tJuIMF8fUBdE0iEjZPOo": {
    "cat": null,
@@ -989,12 +1001,13 @@
   "C8bSP5jgHDPF1gwqGANMce": {
    "cat": null,
    "code": "C8bSP5jgHDPF1gwqGANMce",
-   "fails": 0,
+   "dead_since": 1796926537,
+   "fails": 1,
    "first_seen": 1796850657,
-   "last_checked": 0,
+   "last_checked": 1796926537,
    "name": null,
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "C970pskycAY1akHcbIbJNQ": {
    "cat": null,
@@ -1119,12 +1132,13 @@
   "CHbv9gL7iGdDQRcFFE8hUH": {
    "cat": null,
    "code": "CHbv9gL7iGdDQRcFFE8hUH",
-   "fails": 0,
+   "dead_since": 1796926540,
+   "fails": 1,
    "first_seen": 1796850657,
-   "last_checked": 0,
+   "last_checked": 1796926540,
    "name": null,
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "CK6E98APB3QJ2km9YezE95": {
    "cat": null,
@@ -1149,22 +1163,24 @@
   "CLOEjS0Or7BAsPAdszIqAl": {
    "cat": null,
    "code": "CLOEjS0Or7BAsPAdszIqAl",
-   "fails": 0,
+   "dead_since": 1796926543,
+   "fails": 1,
    "first_seen": 1796850649,
-   "last_checked": 0,
+   "last_checked": 1796926543,
    "name": null,
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "dead"
   },
   "CMPuNPZc5yN3olKzFOx2pO": {
    "cat": null,
    "code": "CMPuNPZc5yN3olKzFOx2pO",
-   "fails": 0,
+   "dead_since": 1796926546,
+   "fails": 1,
    "first_seen": 1796850657,
-   "last_checked": 0,
+   "last_checked": 1796926546,
    "name": null,
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "CMWCIdX0Rix9p9C4qvavtX": {
    "cat": null,
@@ -1209,12 +1225,13 @@
   "CQXHHjPlsWh5RqXt78dKX7": {
    "cat": null,
    "code": "CQXHHjPlsWh5RqXt78dKX7",
-   "fails": 0,
+   "dead_since": 1796926549,
+   "fails": 1,
    "first_seen": 1796850649,
-   "last_checked": 0,
+   "last_checked": 1796926549,
    "name": null,
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "dead"
   },
   "CSQ4AjhpUAx3mtK6tKGBLX": {
    "cat": null,
@@ -1249,12 +1266,13 @@
   "CTSn3UCfBarL64XJIddgo6": {
    "cat": null,
    "code": "CTSn3UCfBarL64XJIddgo6",
-   "fails": 0,
+   "dead_since": 1796926552,
+   "fails": 1,
    "first_seen": 1796850649,
-   "last_checked": 0,
+   "last_checked": 1796926552,
    "name": null,
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "dead"
   },
   "CUXPHtRLGEnA9rnij54Meb": {
    "cat": null,
@@ -1307,24 +1325,28 @@
    "status": "new"
   },
   "CaRbj11iUAs1lXlkuJCElV": {
-   "cat": null,
+   "cat": "other",
    "code": "CaRbj11iUAs1lXlkuJCElV",
    "fails": 0,
    "first_seen": 1796850649,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926556,
+   "link_type": "REGULAR",
+   "name": "اكسسورات",
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "CaWKu4VQtGFJebx6OYx7gm": {
-   "cat": null,
+   "cat": "other",
    "code": "CaWKu4VQtGFJebx6OYx7gm",
    "fails": 0,
    "first_seen": 1796850657,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926559,
+   "link_type": "REGULAR",
+   "name": "⚜️سوق حضرموت العام للبيع والشراء المشروط ⚜️",
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "CdwG6GKwh429H0hGcGkjE8": {
    "cat": null,
@@ -1387,14 +1409,16 @@
    "status": "new"
   },
   "CjQ2aGDDb060bb3LdMBUvw": {
-   "cat": null,
+   "cat": "other",
    "code": "CjQ2aGDDb060bb3LdMBUvw",
    "fails": 0,
    "first_seen": 1796850649,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926562,
+   "link_type": "REGULAR",
+   "name": "🤍🥀🌸",
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "CjfRRnsJXh18MWbrMi8Ty3": {
    "cat": null,
@@ -1409,12 +1433,13 @@
   "CkDv9XysGvC958BhlmYDyc": {
    "cat": null,
    "code": "CkDv9XysGvC958BhlmYDyc",
-   "fails": 0,
+   "dead_since": 1796926565,
+   "fails": 1,
    "first_seen": 1796850657,
-   "last_checked": 0,
+   "last_checked": 1796926565,
    "name": null,
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "CmFRBa03C900BRlBeInsI1": {
    "cat": null,
@@ -1429,12 +1454,13 @@
   "CmJyK2dgO7n3I5RJQWhgGb": {
    "cat": null,
    "code": "CmJyK2dgO7n3I5RJQWhgGb",
-   "fails": 0,
+   "dead_since": 1796926568,
+   "fails": 1,
    "first_seen": 1796850808,
-   "last_checked": 0,
+   "last_checked": 1796926568,
    "name": null,
    "source": "https://www.groupswhatsapplinks.com/2025/07/blog-post.html",
-   "status": "new"
+   "status": "dead"
   },
   "CmZseSZ42yj6BriVA2aEJe": {
    "cat": null,
@@ -1449,12 +1475,13 @@
   "CnAY3x8VA2eJUCPA07e76a": {
    "cat": null,
    "code": "CnAY3x8VA2eJUCPA07e76a",
-   "fails": 0,
+   "dead_since": 1796926571,
+   "fails": 1,
    "first_seen": 1796850823,
-   "last_checked": 0,
+   "last_checked": 1796926571,
    "name": null,
    "source": "https://www.groupswhatsapplinks.com/2024/01/iraq-whatsapp-group-links.html",
-   "status": "new"
+   "status": "dead"
   },
   "Cpl98JeM2en7IprLPGjqT8": {
    "cat": null,
@@ -1847,14 +1874,16 @@
    "status": "new"
   },
   "DYZEL2Y4JfmBSvrln3knct": {
-   "cat": null,
+   "cat": "other",
    "code": "DYZEL2Y4JfmBSvrln3knct",
    "fails": 0,
    "first_seen": 1796850649,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926574,
+   "link_type": "REGULAR",
+   "name": "📲📡🛰📺📻 مرقب المجمعة (١٥٤)",
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "DYoXvD6JsHvEru2A7a7y77": {
    "cat": null,
@@ -1917,14 +1946,16 @@
    "status": "new"
   },
   "DiqLZviJGBL3hw5wdYXvsM": {
-   "cat": null,
+   "cat": "jobs",
    "code": "DiqLZviJGBL3hw5wdYXvsM",
    "fails": 0,
    "first_seen": 1796850649,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926577,
+   "link_type": "REGULAR",
+   "name": "وظائف المملكه العربيه السعوديه",
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "DixEWxf7J0x53m8bRyyOBy": {
    "cat": null,
@@ -1949,12 +1980,13 @@
   "DmF21AdGRQq0EWCPs2eYEn": {
    "cat": null,
    "code": "DmF21AdGRQq0EWCPs2eYEn",
-   "fails": 0,
+   "dead_since": 1796926580,
+   "fails": 1,
    "first_seen": 1796850657,
-   "last_checked": 0,
+   "last_checked": 1796926580,
    "name": null,
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "DmXIuWs1ZYv5CPepI1TY7A": {
    "cat": null,
@@ -2017,14 +2049,16 @@
    "status": "new"
   },
   "DrP2s3912ez687d7t3imWc": {
-   "cat": null,
+   "cat": "other",
    "code": "DrP2s3912ez687d7t3imWc",
    "fails": 0,
    "first_seen": 1796850657,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926583,
+   "link_type": "REGULAR",
+   "name": "@_mémès_ kè",
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "DsGMRi5uZBwKwAviEOM9gI": {
    "cat": null,
@@ -2067,14 +2101,16 @@
    "status": "new"
   },
   "E14m7tZ8kT6Ec1wMpGZMFq": {
-   "cat": null,
+   "cat": "other",
    "code": "E14m7tZ8kT6Ec1wMpGZMFq",
    "fails": 0,
    "first_seen": 1796850657,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926587,
+   "link_type": "REGULAR",
+   "name": "صفا مونديال",
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "E1pvi7qu51h2GpHK4KfWcI": {
    "cat": null,
@@ -2089,12 +2125,13 @@
   "E2JKBiTzvENFOLYGShYSE3": {
    "cat": null,
    "code": "E2JKBiTzvENFOLYGShYSE3",
-   "fails": 0,
+   "dead_since": 1796926589,
+   "fails": 1,
    "first_seen": 1796850657,
-   "last_checked": 0,
+   "last_checked": 1796926589,
    "name": null,
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "E4A0GQMflBTJOcMRFV85eQ": {
    "cat": null,
@@ -2119,12 +2156,13 @@
   "E7qW20s8XQyAQvwt42L0GK": {
    "cat": null,
    "code": "E7qW20s8XQyAQvwt42L0GK",
-   "fails": 0,
+   "dead_since": 1796926592,
+   "fails": 1,
    "first_seen": 1796850657,
-   "last_checked": 0,
+   "last_checked": 1796926592,
    "name": null,
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "EAYy6MxoXV37XEtZIj8jR4": {
    "cat": null,
@@ -2229,12 +2267,13 @@
   "EKZEfT29t32IduYOCkjWTy": {
    "cat": null,
    "code": "EKZEfT29t32IduYOCkjWTy",
-   "fails": 0,
+   "dead_since": 1796926595,
+   "fails": 1,
    "first_seen": 1796850649,
-   "last_checked": 0,
+   "last_checked": 1796926595,
    "name": null,
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "dead"
   },
   "ELI156wIJtz9Ikciwrpuyz": {
    "cat": null,
@@ -2307,14 +2346,16 @@
    "status": "new"
   },
   "EPTj2xQ0R9282Plca41RZK": {
-   "cat": null,
+   "cat": "other",
    "code": "EPTj2xQ0R9282Plca41RZK",
    "fails": 0,
    "first_seen": 1796850657,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926598,
+   "link_type": "REGULAR",
+   "name": "🍃اقتباسات دينيه 🌹🌹🌹",
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "ERt54c4wBTJ8AAM2MxsmPB": {
    "cat": null,
@@ -2347,14 +2388,16 @@
    "status": "new"
   },
   "EUg1Fl9qlSw4HyoCZC9zH0": {
-   "cat": null,
+   "cat": "other",
    "code": "EUg1Fl9qlSw4HyoCZC9zH0",
    "fails": 0,
    "first_seen": 1796850649,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926601,
+   "link_type": "REGULAR",
+   "name": "مجموعة مفيدة🌸",
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "EadbxRay3HV8b6FrwlnQ2r": {
    "cat": null,
@@ -2437,14 +2480,16 @@
    "status": "new"
   },
   "EiAoxBcvmWcDpAFhKMvbp1": {
-   "cat": null,
+   "cat": "other",
    "code": "EiAoxBcvmWcDpAFhKMvbp1",
    "fails": 0,
    "first_seen": 1796850821,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926604,
+   "link_type": "REGULAR",
+   "name": "♡تلآوات خـــــــآشــــــعهہ‏‏(2)♡",
    "source": "https://www.groupswhatsapplinks.com/2024/11/shuyukh-whatsapp-group-link.html",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "ElsdkKc6zX53bcRMqAGRIb": {
    "cat": null,
@@ -2457,14 +2502,16 @@
    "status": "new"
   },
   "EmjWF7rWxm00qqRYTV72oD": {
-   "cat": null,
+   "cat": "other",
    "code": "EmjWF7rWxm00qqRYTV72oD",
    "fails": 0,
    "first_seen": 1796850813,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926607,
+   "link_type": "REGULAR",
+   "name": "ربح من النت (بالحلال)",
    "source": "https://www.groupswhatsapplinks.com/2025/06/blog-post_26.html",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "EmwJPjXwT3x2qSpYF6E4H7": {
    "cat": null,
@@ -2527,24 +2574,27 @@
    "status": "new"
   },
   "EvaxGiYDBqlE4VYJlzQ9AA": {
-   "cat": null,
+   "cat": "other",
    "code": "EvaxGiYDBqlE4VYJlzQ9AA",
    "fails": 0,
    "first_seen": 1796850649,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926610,
+   "link_type": "REGULAR",
+   "name": "اتقو الله لعلكم تفلحون🗣️",
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "EwCgIu9CIZY1MI9cC2bEWN": {
    "cat": null,
    "code": "EwCgIu9CIZY1MI9cC2bEWN",
-   "fails": 0,
+   "dead_since": 1796926613,
+   "fails": 1,
    "first_seen": 1796850657,
-   "last_checked": 0,
+   "last_checked": 1796926613,
    "name": null,
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "ExaJHbZZ0sM6yvSU2RyaBD": {
    "cat": null,
@@ -2619,12 +2669,13 @@
   "F5abuiSMkKa0fsFT4E2ppZ": {
    "cat": null,
    "code": "F5abuiSMkKa0fsFT4E2ppZ",
-   "fails": 0,
+   "dead_since": 1796926616,
+   "fails": 1,
    "first_seen": 1796850649,
-   "last_checked": 0,
+   "last_checked": 1796926616,
    "name": null,
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "dead"
   },
   "F6LS3jembIfFuZvnHvs1q9": {
    "cat": null,
@@ -2649,12 +2700,13 @@
   "F8ItCQytlnO8PDUPo9oRUZ": {
    "cat": null,
    "code": "F8ItCQytlnO8PDUPo9oRUZ",
-   "fails": 0,
+   "dead_since": 1796926619,
+   "fails": 1,
    "first_seen": 1796850657,
-   "last_checked": 0,
+   "last_checked": 1796926619,
    "name": null,
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "F9EaZHLUsWV1cJQ55PGHVi": {
    "cat": null,
@@ -2709,12 +2761,13 @@
   "FCLCJpWpbJtCQL4t3a8FXK": {
    "cat": null,
    "code": "FCLCJpWpbJtCQL4t3a8FXK",
-   "fails": 0,
+   "dead_since": 1796926623,
+   "fails": 1,
    "first_seen": 1796850657,
-   "last_checked": 0,
+   "last_checked": 1796926623,
    "name": null,
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "FCRzQZjjQTa3Dl1a9HGOko": {
    "cat": null,
@@ -2789,12 +2842,13 @@
   "FHYj8AJGR2v3vBnCRiPYnv": {
    "cat": null,
    "code": "FHYj8AJGR2v3vBnCRiPYnv",
-   "fails": 0,
+   "dead_since": 1796926626,
+   "fails": 1,
    "first_seen": 1796850657,
-   "last_checked": 0,
+   "last_checked": 1796926626,
    "name": null,
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "FHvuOe7lIXf5iwMHA1YMW7": {
    "cat": null,
@@ -2897,14 +2951,16 @@
    "status": "new"
   },
   "FVVVdCk29gK5hKhqdVTYEH": {
-   "cat": null,
+   "cat": "other",
    "code": "FVVVdCk29gK5hKhqdVTYEH",
    "fails": 0,
    "first_seen": 1796850657,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926629,
+   "link_type": "REGULAR",
+   "name": "Cricket blast",
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "FWJcK7gJQdR2xa9aiKLImH": {
    "cat": null,
@@ -2917,24 +2973,28 @@
    "status": "new"
   },
   "FaVxcGoYBux6bXtKFIkDCB": {
-   "cat": null,
+   "cat": "sports",
    "code": "FaVxcGoYBux6bXtKFIkDCB",
    "fails": 0,
    "first_seen": 1796850657,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926632,
+   "link_type": "REGULAR",
+   "name": "Football is my life 🖤🥀",
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "FbjlAxRb7KGF13SbBzHTif": {
-   "cat": null,
+   "cat": "other",
    "code": "FbjlAxRb7KGF13SbBzHTif",
    "fails": 0,
    "first_seen": 1796850823,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926635,
+   "link_type": "REGULAR",
+   "name": "؏َ ـآلَمِيّ┋🤍❥︎ 𝑊𝑜𝑟𝑙𝑑𝑤𝑖𝑑𝑒 𓆪 ‏𓆩«",
    "source": "https://www.groupswhatsapplinks.com/2024/01/iraq-whatsapp-group-links.html",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "FcAGepk6noQ8dqpSeM58Bq": {
    "cat": null,
@@ -2947,14 +3007,16 @@
    "status": "new"
   },
   "Fco7iavCu1w6POfsYYM4cT": {
-   "cat": null,
+   "cat": "other",
    "code": "Fco7iavCu1w6POfsYYM4cT",
    "fails": 0,
    "first_seen": 1796850657,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1796926638,
+   "link_type": "REGULAR",
+   "name": "مـمقهـهێ اﺎݪبؤسساﺎء.🖤🙂",
    "source": "https://whtgrouplinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "Fe49uEYGFKt3V9OFx75gXW": {
    "cat": null,
@@ -3019,19 +3081,20 @@
   "FgyU2euPk1c1s8lLtBGuTX": {
    "cat": null,
    "code": "FgyU2euPk1c1s8lLtBGuTX",
-   "fails": 0,
+   "dead_since": 1796926641,
+   "fails": 1,
    "first_seen": 1796850649,
-   "last_checked": 0,
+   "last_checked": 1796926641,
    "name": null,
    "source": "https://www.groupswhatsapplinks.com/2023/02/all-arab-world-chat-whatsapp-group.html",
-   "status": "new"
+   "status": "dead"
   },
   "Fh9RVOzpOW9EPDeJMHXLDu": {
    "cat": null,
    "code": "Fh9RVOzpOW9EPDeJMHXLDu",
-   "fails": 0,
+   "fails": 1,
    "first_seen": 1796850820,
-   "last_checked": 0,
+   "last_checked": 1796926722,
    "name": null,
    "source": "https://www.groupswhatsapplinks.com/2024/11/philippines-whatsapp-group-links.html",
    "status": "new"
