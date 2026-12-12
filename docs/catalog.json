@@ -1,10 +1,179 @@
 {
  "counts": {
+  "education": 1,
   "jobs": 1,
-  "other": 59,
+  "other": 82,
   "sports": 1
  },
  "groups": [
+  {
+   "cat": "other",
+   "code": "CSd01Lur4BrDYVGd6yjPBl",
+   "first_seen": 1796850683,
+   "name": "Subscribe exchange",
+   "verified": 1797061690
+  },
+  {
+   "cat": "education",
+   "code": "CSQ4AjhpUAx3mtK6tKGBLX",
+   "first_seen": 1796850678,
+   "name": "Quran learner's",
+   "verified": 1797061687
+  },
+  {
+   "cat": "other",
+   "code": "CQUDxlXtcL99GWhRKSZHW6",
+   "first_seen": 1796850681,
+   "name": "Alexander Nevsky Nomads ⛪🌌",
+   "verified": 1797061684
+  },
+  {
+   "cat": "other",
+   "code": "CMe83G1PK5DHqRZTAILqmS",
+   "first_seen": 1796850683,
+   "name": "GOLD VIP SIGNALS",
+   "verified": 1797061678
+  },
+  {
+   "cat": "other",
+   "code": "CK6Kn0CNbDOBM4qZL94WPO",
+   "first_seen": 1796850678,
+   "name": "Youtube paid promotion",
+   "verified": 1797061671
+  },
+  {
+   "cat": "other",
+   "code": "CGdrAVSAKI2H1GM4dKdKxk",
+   "first_seen": 1796850683,
+   "name": "NON CUSTOM MOBILE STORE",
+   "verified": 1797061663
+  },
+  {
+   "cat": "other",
+   "code": "CCZIerHEt9DBLTLuRl7Dy5",
+   "first_seen": 1796850683,
+   "name": "The lallantop",
+   "verified": 1797061651
+  },
+  {
+   "cat": "other",
+   "code": "CCTTG7PHW2lA3iUxaBNVgO",
+   "first_seen": 1796850678,
+   "name": "Seo guest post marking 🫳🏻",
+   "verified": 1797061648
+  },
+  {
+   "cat": "other",
+   "code": "C6S96sqegGJJjVuUnCKY5c",
+   "first_seen": 1796850683,
+   "name": "Adult Videos🔞",
+   "verified": 1797061630
+  },
+  {
+   "cat": "other",
+   "code": "C5CTDyT3mwuFSH9U5ECMbl",
+   "first_seen": 1796850672,
+   "name": "Psychic & Divination Practices",
+   "verified": 1797061627
+  },
+  {
+   "cat": "other",
+   "code": "C0cUKbQzIhdLXmZ4wXwdJX",
+   "first_seen": 1796850681,
+   "name": "Arno Art Admirers 🌉🖌️",
+   "verified": 1797061611
+  },
+  {
+   "cat": "other",
+   "code": "BxeOCWzrPP6AG32ZOutWWw",
+   "first_seen": 1796850683,
+   "name": "UniQue Bull 📊 Official Community.",
+   "verified": 1797061606
+  },
+  {
+   "cat": "other",
+   "code": "BqQFNcEXdIw50tga4PA8ZN",
+   "first_seen": 1796850681,
+   "name": "Barcelona Budget Brigade ⚽💳",
+   "verified": 1797061597
+  },
+  {
+   "cat": "other",
+   "code": "BlHZPUVtPnZFqYVSBEhYKX",
+   "first_seen": 1796850681,
+   "name": "Austin Roadtrip Renegades 🤠🛤️",
+   "verified": 1797061588
+  },
+  {
+   "cat": "other",
+   "code": "Be0pRmo8HhfHISRVQ3cinh",
+   "first_seen": 1796850681,
+   "name": "Asbury Park Beach 🌶🍑👱‍♀️💃💅",
+   "verified": 1797061572
+  },
+  {
+   "cat": "other",
+   "code": "Bcl8mcBb85D7WbC3zZ03Kd",
+   "first_seen": 1796850683,
+   "name": "Տ𝕄  𝐺𝑟𝑜𝑢𝑝",
+   "verified": 1797061569
+  },
+  {
+   "cat": "other",
+   "code": "BYrK4SAbwCj6RVHwP4GH3c",
+   "first_seen": 1796850683,
+   "name": "Allama Muhammad Umar Faiz Qadri",
+   "verified": 1797061563
+  },
+  {
+   "cat": "other",
+   "code": "BX8G9PbC1nPC0j0In85TgT",
+   "first_seen": 1796850678,
+   "name": "MUDHIRAJ YOUTH GROUP 💪🦁",
+   "verified": 1797061557
+  },
+  {
+   "cat": "other",
+   "code": "BUfBcQ1JFnpBUFTfOPFAVF",
+   "first_seen": 1796850683,
+   "name": "Thriftttyy",
+   "verified": 1797061553
+  },
+  {
+   "cat": "other",
+   "code": "BQXpMaSYnne33fG5Y4HAXU",
+   "first_seen": 1796850683,
+   "name": "Tiktok Views..",
+   "verified": 1797061547
+  },
+  {
+   "cat": "other",
+   "code": "BLEZ53LwACa5ZLHHWfy3gH",
+   "first_seen": 1796850683,
+   "name": "YouTube video & subscribe",
+   "verified": 1797061544
+  },
+  {
+   "cat": "other",
+   "code": "BHD9P8Gt3ACLkBtaAhGWNS",
+   "first_seen": 1796850683,
+   "name": "🌺T̥ͦh̥ͦe̥ͦ🌼  w̥ͦo̥ͦr̥ͦl̥ͦd̥ͦ🌏🌹o̥ͦf̥ͦ 📿  i̥ͦs̥ͦl̥ͦḁͦm̥ͦi̥ͦc̥ͦ 🕋🕌 g̥ͦr̥ͦo̥ͦu̥ͦp̥ͦ💯🌹💯",
+   "verified": 1797061541
+  },
+  {
+   "cat": "other",
+   "code": "BBPQIhJ5HFrH7mViTb1AEX",
+   "first_seen": 1796850678,
+   "name": "Social media promotion 3",
+   "verified": 1797061532
+  },
+  {
+   "cat": "other",
+   "code": "BAIa25bnzcR5kb6rqAU3SC",
+   "first_seen": 1796850678,
+   "name": "Alfaz Gopala Ke ❣️",
+   "verified": 1797061529
+  },
   {
    "cat": "other",
    "code": "B7OoxnBmXnzAWCl5rfZGiK",
@@ -433,7 +602,7 @@
    "verified": 1796850745
   }
  ],
- "total": 61,
- "updated": "2026-12-11T11:04:52Z",
- "version": 1796987092
+ "total": 85,
+ "updated": "2026-12-12T07:49:25Z",
+ "version": 1797061765
 }
