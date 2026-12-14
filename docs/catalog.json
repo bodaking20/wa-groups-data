@@ -1,12 +1,159 @@
 {
  "counts": {
-  "education": 1,
+  "education": 2,
   "jobs": 2,
-  "other": 103,
+  "other": 123,
   "sports": 1,
   "wholesale": 1
  },
  "groups": [
+  {
+   "cat": "other",
+   "code": "FCRzQZjjQTa3Dl1a9HGOko",
+   "first_seen": 1796850678,
+   "name": "Dream 11 Winner",
+   "verified": 1797240928
+  },
+  {
+   "cat": "other",
+   "code": "F7N4yUwqaye531NYYNZC2v",
+   "first_seen": 1796850683,
+   "name": "Sanu Collection👗🛍️",
+   "verified": 1797240905
+  },
+  {
+   "cat": "other",
+   "code": "F53fVVRuDAg8Lnn8kvrJ5S",
+   "first_seen": 1796850678,
+   "name": "Daily newspaper",
+   "verified": 1797240898
+  },
+  {
+   "cat": "other",
+   "code": "F3QrMe1G4rfJZFrL3L04wR",
+   "first_seen": 1796850681,
+   "name": "Ball Busters 🏐💣",
+   "verified": 1797240895
+  },
+  {
+   "cat": "other",
+   "code": "Ez695g7uJ5OBO4NUbiyHgu",
+   "first_seen": 1796850683,
+   "name": "Mj Nova 🛍️",
+   "verified": 1797240891
+  },
+  {
+   "cat": "other",
+   "code": "EyihFs1aZ6ZKBAKtCgpmBu",
+   "first_seen": 1796850678,
+   "name": "Movies and Drama Series 🍿🎥",
+   "verified": 1797240888
+  },
+  {
+   "cat": "other",
+   "code": "ExuWMszWcQiBuJdIjjrA2a",
+   "first_seen": 1796850683,
+   "name": "OUTLOOK MEN'S WEAR 😎",
+   "verified": 1797240881
+  },
+  {
+   "cat": "other",
+   "code": "ExaJHbZZ0sM6yvSU2RyaBD",
+   "first_seen": 1796850683,
+   "name": "Gilget Baltistan and K2 Tourism and Guiding",
+   "verified": 1797240877
+  },
+  {
+   "cat": "education",
+   "code": "Ep5Mt82Yw114n8MiYTludN",
+   "first_seen": 1796850683,
+   "name": "Learn german with each other",
+   "verified": 1797240870
+  },
+  {
+   "cat": "other",
+   "code": "EoRTdAXTw6v9XGTmPI1mur",
+   "first_seen": 1796850678,
+   "name": "Paid YouTube Monetize",
+   "verified": 1797240865
+  },
+  {
+   "cat": "other",
+   "code": "EnP3c0DmTr4CvV93aP1Hhx",
+   "first_seen": 1796850683,
+   "name": "Only Karachi 🚘car sale purchase",
+   "verified": 1797240862
+  },
+  {
+   "cat": "other",
+   "code": "EmwJPjXwT3x2qSpYF6E4H7",
+   "first_seen": 1796850681,
+   "name": "Barcelona Boho Babes 🌸⚽",
+   "verified": 1797240855
+  },
+  {
+   "cat": "other",
+   "code": "EhehFLLaFZtIhmwj8fWtkD",
+   "first_seen": 1796850683,
+   "name": "Social power💪",
+   "verified": 1797240848
+  },
+  {
+   "cat": "other",
+   "code": "EgvFLV1FanJ1uL1iMu5XaC",
+   "first_seen": 1796850681,
+   "name": "Alki Beach Seattle 🪁🏄🏽🏊🩵",
+   "verified": 1797240845
+  },
+  {
+   "cat": "other",
+   "code": "EadbxRay3HV8b6FrwlnQ2r",
+   "first_seen": 1796850683,
+   "name": "TS & AP Real estate Advisors",
+   "verified": 1797240824
+  },
+  {
+   "cat": "other",
+   "code": "EU7VjrAsFKR7N6w4FnXJJw",
+   "first_seen": 1796850683,
+   "name": "𝙂𝘼𝘿𝙂𝙀𝙏𝙎 𝙎𝙋𝙃𝙀𝙍𝙀 🛒🛍️",
+   "verified": 1797240820
+  },
+  {
+   "cat": "other",
+   "code": "ELI156wIJtz9Ikciwrpuyz",
+   "first_seen": 1796850678,
+   "name": "SmmGreata.com",
+   "verified": 1797240789
+  },
+  {
+   "cat": "other",
+   "code": "EHYGngWxd2l8LYikV2USF0",
+   "first_seen": 1796850681,
+   "name": "Alcázar Adventurers 🏰🌴",
+   "verified": 1797240782
+  },
+  {
+   "cat": "other",
+   "code": "EFkjBpxmCmw5PgGFmBjoq4",
+   "first_seen": 1796850678,
+   "name": "Meesho Local Deals",
+   "verified": 1797240775
+  },
+  {
+   "cat": "other",
+   "code": "EBBAw7TMDL0IGT8e5cxvDc",
+   "first_seen": 1796850683,
+   "name": "Paytm Loot Offer",
+   "verified": 1797240757
+  },
+  {
+   "cat": "other",
+   "code": "E1pvi7qu51h2GpHK4KfWcI",
+   "first_seen": 1796850678,
+   "name": "🕉️ROCKEY BHAI TIPS🕉️",
+   "verified": 1797240743
+  },
   {
    "cat": "other",
    "code": "Dv2JMKUXHRK6JXbHl64FTz",
@@ -764,7 +911,7 @@
    "verified": 1796850745
   }
  ],
- "total": 108,
- "updated": "2026-12-13T17:50:24Z",
- "version": 1797184224
+ "total": 129,
+ "updated": "2026-12-14T09:36:33Z",
+ "version": 1797240993
 }
