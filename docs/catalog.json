@@ -1,12 +1,229 @@
 {
  "counts": {
   "education": 2,
-  "jobs": 2,
-  "other": 123,
+  "jobs": 3,
+  "other": 136,
   "sports": 1,
   "wholesale": 1
  },
  "groups": [
+  {
+   "cat": "other",
+   "code": "FvuiYhAcyfr47qZVCrY9fo",
+   "first_seen": 1796850683,
+   "name": "YT Support New",
+   "verified": 1797336248
+  },
+  {
+   "cat": "other",
+   "code": "FvpfD7hB4k8B0G5hPgKXeD",
+   "first_seen": 1796850678,
+   "name": "Aishwarya Silks and Suits",
+   "verified": 1797336245
+  },
+  {
+   "cat": "other",
+   "code": "FuhEM4ZS9uI5SZf5ltBvpX",
+   "first_seen": 1796850683,
+   "name": "ABVP Secunderabad Jilla 2026-27🚩",
+   "verified": 1797336238
+  },
+  {
+   "cat": "jobs",
+   "code": "Fuar2CvJCAG2T9DNmZHt6b",
+   "first_seen": 1796850683,
+   "name": "Office Work Vacancy",
+   "verified": 1797336235
+  },
+  {
+   "cat": "other",
+   "code": "Fo3emdrLEwa0hvwmuxmNlK",
+   "first_seen": 1796850678,
+   "name": "Social Media Promotion",
+   "verified": 1797336222
+  },
+  {
+   "cat": "other",
+   "code": "FlFOYh5kmg4H0FBQSmXA2i",
+   "first_seen": 1796850683,
+   "name": "ASIA NO 1 BGMI UC SALES",
+   "verified": 1797336215
+  },
+  {
+   "cat": "other",
+   "code": "Fj3QzHI9QnO5XJlFJI6C8V",
+   "first_seen": 1796850672,
+   "name": "Paranormal & Unexplained Phenomena",
+   "verified": 1797336209
+  },
+  {
+   "cat": "other",
+   "code": "FcAGepk6noQ8dqpSeM58Bq",
+   "first_seen": 1796850683,
+   "name": "Round in Oman travel & car rental",
+   "verified": 1797336182
+  },
+  {
+   "cat": "other",
+   "code": "FUssITytI1cA79X9eoQXPQ",
+   "first_seen": 1796850683,
+   "name": "E-Commerce business",
+   "verified": 1797336175
+  },
+  {
+   "cat": "other",
+   "code": "FQ7yiMa3BSn8z5106c6d4H",
+   "first_seen": 1796850678,
+   "name": "6- A, B,C  -SS-BS-ENGHind",
+   "verified": 1797336165
+  },
+  {
+   "cat": "other",
+   "code": "FOAsp2zGEW57IMPhHa6FBB",
+   "first_seen": 1796850683,
+   "name": "I want to join the illuminate 666 to become rich and powerful WhatsApp us +2348148399153",
+   "verified": 1797336159
+  },
+  {
+   "cat": "other",
+   "code": "FGsQpTlweKV5r6exk4JOjI",
+   "first_seen": 1796850683,
+   "name": "*➪social media 𝗦𝗲𝗿𝘃𝗶𝗰𝗲𝘀 ➾↧↧↧* ✅🔥",
+   "verified": 1797336142
+  },
+  {
+   "cat": "other",
+   "code": "FDsHszSPdm9IqBMK0KFDZw",
+   "first_seen": 1796850683,
+   "name": "Tamil troll",
+   "verified": 1797336133
+  },
+  {
+   "cat": "other",
+   "code": "FDZvNQUcrj8K4dOuUR4oOU",
+   "first_seen": 1796850681,
+   "name": "Arabian Nights Nomads 🌙🐪",
+   "verified": 1797336129
+  },
+  {
+   "cat": "other",
+   "code": "Fco7iavCu1w6POfsYYM4cT",
+   "first_seen": 1796850657,
+   "name": "مـمقهـهێ اﺎݪبؤسساﺎء.🖤🙂",
+   "verified": 1797336126
+  },
+  {
+   "cat": "other",
+   "code": "FbjlAxRb7KGF13SbBzHTif",
+   "first_seen": 1796850823,
+   "name": "؏َ ـآلَمِيّ┋🤍❥︎ 𝑊𝑜𝑟𝑙𝑑𝑤𝑖𝑑𝑒 𓆪 ‏𓆩«",
+   "verified": 1797336123
+  },
+  {
+   "cat": "sports",
+   "code": "FaVxcGoYBux6bXtKFIkDCB",
+   "first_seen": 1796850657,
+   "name": "Football is my life 🖤🥀",
+   "verified": 1797336119
+  },
+  {
+   "cat": "other",
+   "code": "EvaxGiYDBqlE4VYJlzQ9AA",
+   "first_seen": 1796850649,
+   "name": "اتقو الله لعلكم تفلحون🗣️",
+   "verified": 1797336116
+  },
+  {
+   "cat": "other",
+   "code": "EmjWF7rWxm00qqRYTV72oD",
+   "first_seen": 1796850813,
+   "name": "ربح من النت (بالحلال)",
+   "verified": 1797336113
+  },
+  {
+   "cat": "other",
+   "code": "EiAoxBcvmWcDpAFhKMvbp1",
+   "first_seen": 1796850821,
+   "name": "♡تلآوات خـــــــآشــــــعهہ‏‏(2)♡",
+   "verified": 1797336109
+  },
+  {
+   "cat": "other",
+   "code": "EUg1Fl9qlSw4HyoCZC9zH0",
+   "first_seen": 1796850649,
+   "name": "مجموعة مفيدة🌸",
+   "verified": 1797336106
+  },
+  {
+   "cat": "other",
+   "code": "EPTj2xQ0R9282Plca41RZK",
+   "first_seen": 1796850657,
+   "name": "🍃اقتباسات دينيه 🌹🌹🌹",
+   "verified": 1797336103
+  },
+  {
+   "cat": "other",
+   "code": "E14m7tZ8kT6Ec1wMpGZMFq",
+   "first_seen": 1796850657,
+   "name": "صفا مونديال",
+   "verified": 1797336100
+  },
+  {
+   "cat": "other",
+   "code": "DrP2s3912ez687d7t3imWc",
+   "first_seen": 1796850657,
+   "name": "@_mémès_ kè",
+   "verified": 1797336096
+  },
+  {
+   "cat": "jobs",
+   "code": "DiqLZviJGBL3hw5wdYXvsM",
+   "first_seen": 1796850649,
+   "name": "وظائف المملكه العربيه السعوديه",
+   "verified": 1797336093
+  },
+  {
+   "cat": "other",
+   "code": "DYZEL2Y4JfmBSvrln3knct",
+   "first_seen": 1796850649,
+   "name": "📲📡🛰📺📻 مرقب المجمعة (١٥٤)",
+   "verified": 1797336089
+  },
+  {
+   "cat": "other",
+   "code": "CjQ2aGDDb060bb3LdMBUvw",
+   "first_seen": 1796850649,
+   "name": "🤍🥀🌸",
+   "verified": 1797336086
+  },
+  {
+   "cat": "other",
+   "code": "CaWKu4VQtGFJebx6OYx7gm",
+   "first_seen": 1796850657,
+   "name": "⚜️سوق حضرموت العام للبيع والشراء المشروط ⚜️",
+   "verified": 1797336082
+  },
+  {
+   "cat": "other",
+   "code": "CaRbj11iUAs1lXlkuJCElV",
+   "first_seen": 1796850649,
+   "name": "اكسسورات",
+   "verified": 1797336079
+  },
+  {
+   "cat": "other",
+   "code": "BsYtrnoQPVbCZU2kf03A8l",
+   "first_seen": 1796850657,
+   "name": "حراج المملكة🇸🇦",
+   "verified": 1797336076
+  },
+  {
+   "cat": "other",
+   "code": "6Dml3EICXdQGWha7WqVtYU",
+   "first_seen": 1796850657,
+   "name": "👫3⃣نحو تربيه صالحه👫",
+   "verified": 1797336072
+  },
   {
    "cat": "other",
    "code": "FCRzQZjjQTa3Dl1a9HGOko",
@@ -527,125 +744,6 @@
   },
   {
    "cat": "other",
-   "code": "Fco7iavCu1w6POfsYYM4cT",
-   "first_seen": 1796850657,
-   "name": "مـمقهـهێ اﺎݪبؤسساﺎء.🖤🙂",
-   "verified": 1797124406
-  },
-  {
-   "cat": "other",
-   "code": "FbjlAxRb7KGF13SbBzHTif",
-   "first_seen": 1796850823,
-   "name": "؏َ ـآلَمِيّ┋🤍❥︎ 𝑊𝑜𝑟𝑙𝑑𝑤𝑖𝑑𝑒 𓆪 ‏𓆩«",
-   "verified": 1797124403
-  },
-  {
-   "cat": "sports",
-   "code": "FaVxcGoYBux6bXtKFIkDCB",
-   "first_seen": 1796850657,
-   "name": "Football is my life 🖤🥀",
-   "verified": 1797124399
-  },
-  {
-   "cat": "other",
-   "code": "EvaxGiYDBqlE4VYJlzQ9AA",
-   "first_seen": 1796850649,
-   "name": "اتقو الله لعلكم تفلحون🗣️",
-   "verified": 1797124392
-  },
-  {
-   "cat": "other",
-   "code": "EmjWF7rWxm00qqRYTV72oD",
-   "first_seen": 1796850813,
-   "name": "ربح من النت (بالحلال)",
-   "verified": 1797124389
-  },
-  {
-   "cat": "other",
-   "code": "EiAoxBcvmWcDpAFhKMvbp1",
-   "first_seen": 1796850821,
-   "name": "♡تلآوات خـــــــآشــــــعهہ‏‏(2)♡",
-   "verified": 1797124385
-  },
-  {
-   "cat": "other",
-   "code": "EUg1Fl9qlSw4HyoCZC9zH0",
-   "first_seen": 1796850649,
-   "name": "مجموعة مفيدة🌸",
-   "verified": 1797124382
-  },
-  {
-   "cat": "other",
-   "code": "EPTj2xQ0R9282Plca41RZK",
-   "first_seen": 1796850657,
-   "name": "🍃اقتباسات دينيه 🌹🌹🌹",
-   "verified": 1797124378
-  },
-  {
-   "cat": "other",
-   "code": "E14m7tZ8kT6Ec1wMpGZMFq",
-   "first_seen": 1796850657,
-   "name": "صفا مونديال",
-   "verified": 1797124374
-  },
-  {
-   "cat": "other",
-   "code": "DrP2s3912ez687d7t3imWc",
-   "first_seen": 1796850657,
-   "name": "@_mémès_ kè",
-   "verified": 1797124370
-  },
-  {
-   "cat": "jobs",
-   "code": "DiqLZviJGBL3hw5wdYXvsM",
-   "first_seen": 1796850649,
-   "name": "وظائف المملكه العربيه السعوديه",
-   "verified": 1797124367
-  },
-  {
-   "cat": "other",
-   "code": "DYZEL2Y4JfmBSvrln3knct",
-   "first_seen": 1796850649,
-   "name": "📲📡🛰📺📻 مرقب المجمعة (١٥٤)",
-   "verified": 1797124364
-  },
-  {
-   "cat": "other",
-   "code": "CjQ2aGDDb060bb3LdMBUvw",
-   "first_seen": 1796850649,
-   "name": "🤍🥀🌸",
-   "verified": 1797124360
-  },
-  {
-   "cat": "other",
-   "code": "CaWKu4VQtGFJebx6OYx7gm",
-   "first_seen": 1796850657,
-   "name": "⚜️سوق حضرموت العام للبيع والشراء المشروط ⚜️",
-   "verified": 1797124357
-  },
-  {
-   "cat": "other",
-   "code": "CaRbj11iUAs1lXlkuJCElV",
-   "first_seen": 1796850649,
-   "name": "اكسسورات",
-   "verified": 1797124353
-  },
-  {
-   "cat": "other",
-   "code": "BsYtrnoQPVbCZU2kf03A8l",
-   "first_seen": 1796850657,
-   "name": "حراج المملكة🇸🇦",
-   "verified": 1797124350
-  },
-  {
-   "cat": "other",
-   "code": "6Dml3EICXdQGWha7WqVtYU",
-   "first_seen": 1796850657,
-   "name": "👫3⃣نحو تربيه صالحه👫",
-   "verified": 1797124347
-  },
-  {
-   "cat": "other",
    "code": "CSd01Lur4BrDYVGd6yjPBl",
    "first_seen": 1796850683,
    "name": "Subscribe exchange",
@@ -911,7 +1009,7 @@
    "verified": 1796850745
   }
  ],
- "total": 129,
- "updated": "2026-12-14T09:36:33Z",
- "version": 1797240993
+ "total": 143,
+ "updated": "2026-12-15T12:05:18Z",
+ "version": 1797336318
 }
