@@ -4460,14 +4460,16 @@
    "suspicious": false
   },
   "HNmTrTROUoE4sfUbP7wqZx": {
-   "cat": null,
+   "cat": "other",
    "code": "HNmTrTROUoE4sfUbP7wqZx",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449320,
+   "link_type": "REGULAR",
+   "name": "ZARR sales only Bengaluru",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "HP9qJERifvJ4U60hnLs55K": {
    "cat": "other",
@@ -4482,24 +4484,28 @@
    "suspicious": false
   },
   "HPcafBsYkTX9U3rcBd6J2w": {
-   "cat": null,
+   "cat": "other",
    "code": "HPcafBsYkTX9U3rcBd6J2w",
    "fails": 0,
    "first_seen": 1796850681,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449323,
+   "link_type": "REGULAR",
+   "name": "Artistic Avenue Adventurers 🎨🚶‍♀️",
    "source": "https://groupchatlink.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "HSdak88tiAp5KBbCbdPQUz": {
-   "cat": null,
+   "cat": "other",
    "code": "HSdak88tiAp5KBbCbdPQUz",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449326,
+   "link_type": "REGULAR",
+   "name": "Traders Terminal - Group",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "HTP4RjdzM2xEAUYIGBhGQZ": {
    "cat": null,
@@ -4513,24 +4519,28 @@
    "status": "dead"
   },
   "HTdze1XBYGGIRlUe8KObWB": {
-   "cat": null,
+   "cat": "other",
    "code": "HTdze1XBYGGIRlUe8KObWB",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449329,
+   "link_type": "REGULAR",
+   "name": "🍁🫸🏻••~ফ্রেন্ডোপিডিয়া~••🫷🏻🍁",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "HUPGdKXswiG9tgOVuiOREx": {
-   "cat": null,
+   "cat": "other",
    "code": "HUPGdKXswiG9tgOVuiOREx",
    "fails": 0,
    "first_seen": 1796850678,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449332,
+   "link_type": "REGULAR",
+   "name": "TASCO FF STORE 1",
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "HUi8nMf06ju4Pizmek3Xps": {
    "cat": null,
@@ -4546,22 +4556,24 @@
   "HV5V9TklGol3xzFy8Zw7zW": {
    "cat": null,
    "code": "HV5V9TklGol3xzFy8Zw7zW",
-   "fails": 0,
+   "dead_since": 1797449335,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449335,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "HZZSSxXTuzh0cx2bB4PlV7": {
    "cat": null,
    "code": "HZZSSxXTuzh0cx2bB4PlV7",
-   "fails": 0,
+   "dead_since": 1797449338,
+   "fails": 1,
    "first_seen": 1796850678,
-   "last_checked": 0,
+   "last_checked": 1797449338,
    "name": null,
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "dead"
   },
   "Hahzqq2HuT81gc9gahDQ5J": {
    "cat": null,
@@ -4586,14 +4598,16 @@
    "status": "dead"
   },
   "HcavQe8havoKe96Dsrsalg": {
-   "cat": null,
+   "cat": "other",
    "code": "HcavQe8havoKe96Dsrsalg",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449341,
+   "link_type": "REGULAR",
+   "name": "Online earning",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "Hce1f39GbV1CvOLDqgG9xs": {
    "cat": null,
@@ -4609,22 +4623,24 @@
   "Hd7KW1ZbkTE0MaMbtXgHNj": {
    "cat": null,
    "code": "Hd7KW1ZbkTE0MaMbtXgHNj",
-   "fails": 0,
+   "dead_since": 1797449344,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449344,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "HdLFNBVCecrD9T7GJ9cvm3": {
    "cat": null,
    "code": "HdLFNBVCecrD9T7GJ9cvm3",
-   "fails": 0,
+   "dead_since": 1797449347,
+   "fails": 1,
    "first_seen": 1796850678,
-   "last_checked": 0,
+   "last_checked": 1797449347,
    "name": null,
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "dead"
   },
   "Hf5jh2sUBb8E3XC8ZW8VEy": {
    "cat": null,
@@ -4640,12 +4656,13 @@
   "HfiGUQ5HhmLJxmNCM07xs5": {
    "cat": null,
    "code": "HfiGUQ5HhmLJxmNCM07xs5",
-   "fails": 0,
+   "dead_since": 1797449350,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449350,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "HfkBdtsO6Cp0p8eJ6wL29f": {
    "cat": null,
@@ -4671,74 +4688,85 @@
    "suspicious": false
   },
   "Hh4WT4qh1vd99BC3BDz6DA": {
-   "cat": null,
+   "cat": "other",
    "code": "Hh4WT4qh1vd99BC3BDz6DA",
    "fails": 0,
    "first_seen": 1796850678,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449353,
+   "link_type": "REGULAR",
+   "name": "Zalim group di",
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "Hhi3ao97pa7Go4sdNK98xw": {
-   "cat": null,
+   "cat": "other",
    "code": "Hhi3ao97pa7Go4sdNK98xw",
    "fails": 0,
    "first_seen": 1796850678,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449356,
+   "link_type": "REGULAR",
+   "name": "Vinny. Jewelry.collection",
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "Hk5XjS1JnHI0kig0F9MNWJ": {
    "cat": null,
    "code": "Hk5XjS1JnHI0kig0F9MNWJ",
-   "fails": 0,
+   "dead_since": 1797449359,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449359,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "HkJ2wwHTtCa7ELaMxX4QOm": {
    "cat": null,
    "code": "HkJ2wwHTtCa7ELaMxX4QOm",
-   "fails": 0,
+   "dead_since": 1797449363,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449363,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "HlRPuSA30sIGeRCeSflKti": {
-   "cat": null,
+   "cat": "other",
    "code": "HlRPuSA30sIGeRCeSflKti",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449366,
+   "link_type": "REGULAR",
+   "name": "Story teller's Haven",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "Hlw4jHOZxcKEFGyckVZMum": {
    "cat": null,
    "code": "Hlw4jHOZxcKEFGyckVZMum",
-   "fails": 0,
+   "dead_since": 1797449369,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449369,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "Hnr6vG51CYxLVOwbnNJ7GU": {
-   "cat": null,
+   "cat": "other",
    "code": "Hnr6vG51CYxLVOwbnNJ7GU",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449372,
+   "link_type": "REGULAR",
+   "name": "FOREX ONLINE TRADING INVESTMENT",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": true
   },
   "HoVj6Rzm4oJC0SaBk2T1Yb": {
    "cat": "other",
@@ -4755,102 +4783,115 @@
   "Hq7tyRcranZLfTdHeFZxMu": {
    "cat": null,
    "code": "Hq7tyRcranZLfTdHeFZxMu",
-   "fails": 0,
+   "dead_since": 1797449375,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449375,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "HqcZdsidQbP1f4dIoHFfBJ": {
-   "cat": null,
+   "cat": "other",
    "code": "HqcZdsidQbP1f4dIoHFfBJ",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449378,
+   "link_type": "REGULAR",
+   "name": "Balochistan  Online Shopping 🛍️🛒",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "HrJGqRYNBE9D2yrlrz8Fsb": {
    "cat": null,
    "code": "HrJGqRYNBE9D2yrlrz8Fsb",
-   "fails": 0,
+   "dead_since": 1797449381,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449381,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "HrMICyOP6G82Yt0tHjUQcb": {
    "cat": null,
    "code": "HrMICyOP6G82Yt0tHjUQcb",
-   "fails": 0,
+   "dead_since": 1797449385,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449385,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "HrQvZZqkwpALswTHawRksH": {
-   "cat": null,
+   "cat": "other",
    "code": "HrQvZZqkwpALswTHawRksH",
    "fails": 0,
    "first_seen": 1796850678,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449388,
+   "link_type": "REGULAR",
+   "name": "SUB 4 SUB _YT",
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "HtC3Ig8MGwu6R9ZIdvnvH5": {
    "cat": null,
    "code": "HtC3Ig8MGwu6R9ZIdvnvH5",
-   "fails": 0,
+   "dead_since": 1797449391,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449391,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "HtQgURWU5LG3JgyNqHD9Nl": {
    "cat": null,
    "code": "HtQgURWU5LG3JgyNqHD9Nl",
-   "fails": 0,
+   "dead_since": 1797449394,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449394,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "HtcjFRjKq0bI4SahZv92mz": {
    "cat": null,
    "code": "HtcjFRjKq0bI4SahZv92mz",
-   "fails": 0,
+   "dead_since": 1797449397,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449397,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "Hv98OKGGKUOJRp4HSWELPF": {
    "cat": null,
    "code": "Hv98OKGGKUOJRp4HSWELPF",
-   "fails": 0,
+   "dead_since": 1797449400,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449400,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "HvKjLUUs3Bl5Jjlk3NDGvE": {
-   "cat": null,
+   "cat": "jobs",
    "code": "HvKjLUUs3Bl5Jjlk3NDGvE",
    "fails": 0,
    "first_seen": 1796850678,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449403,
+   "link_type": "REGULAR",
+   "name": "Allpaperjob com 10",
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "HvX5tTJ5bzd8FrG0oOxtYy": {
    "cat": null,
@@ -4866,52 +4907,59 @@
   "Hvj27KZ9vZd951438Ung5e": {
    "cat": null,
    "code": "Hvj27KZ9vZd951438Ung5e",
-   "fails": 0,
+   "dead_since": 1797449406,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449406,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "HwvrpdZal2C8Dxz8mKOxkY": {
    "cat": null,
    "code": "HwvrpdZal2C8Dxz8mKOxkY",
-   "fails": 0,
+   "dead_since": 1797449409,
+   "fails": 1,
    "first_seen": 1796850678,
-   "last_checked": 0,
+   "last_checked": 1797449409,
    "name": null,
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "dead"
   },
   "Hwy5o0N54po3VPh9wK1iQq": {
-   "cat": null,
+   "cat": "other",
    "code": "Hwy5o0N54po3VPh9wK1iQq",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449412,
+   "link_type": "REGULAR",
+   "name": "༺Only🥇Tik Tok🏅Vedios༻",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "Hx6zH8veFjwL7cFQtvsGAm": {
    "cat": null,
    "code": "Hx6zH8veFjwL7cFQtvsGAm",
-   "fails": 0,
+   "dead_since": 1797449416,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449416,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "HyRAS9t0dFL8kacp9Hrpwy": {
-   "cat": null,
+   "cat": "other",
    "code": "HyRAS9t0dFL8kacp9Hrpwy",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449419,
+   "link_type": "REGULAR",
+   "name": "Hole Sale Online Shopping Group",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "HySeupX9q6mAo8LCXRaOWE": {
    "cat": "other",
@@ -4926,24 +4974,28 @@
    "suspicious": false
   },
   "HyxyTA1fbbWBm9VUPyiYdP": {
-   "cat": null,
+   "cat": "jobs",
    "code": "HyxyTA1fbbWBm9VUPyiYdP",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449422,
+   "link_type": "REGULAR",
+   "name": "Jobs, Ads and Updates Tamil",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "I3ppErw9W5f7tsmhVzxANc": {
-   "cat": null,
+   "cat": "other",
    "code": "I3ppErw9W5f7tsmhVzxANc",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449425,
+   "link_type": "REGULAR",
+   "name": "DU Business",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "I41fcOYHLNvDpC7RqJRBnG": {
    "cat": "other",
@@ -4960,52 +5012,60 @@
   "I5fizxidKfPKiXCyHYJMv1": {
    "cat": null,
    "code": "I5fizxidKfPKiXCyHYJMv1",
-   "fails": 0,
+   "dead_since": 1797449428,
+   "fails": 1,
    "first_seen": 1796850678,
-   "last_checked": 0,
+   "last_checked": 1797449428,
    "name": null,
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "dead"
   },
   "I6AcjIljf3e8eZP17TQAOA": {
-   "cat": null,
+   "cat": "other",
    "code": "I6AcjIljf3e8eZP17TQAOA",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449431,
+   "link_type": "REGULAR",
+   "name": "ILLUMINATI brotherhood",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "I6J8ojyESD3Cdwhv9qJyRL": {
-   "cat": null,
+   "cat": "other",
    "code": "I6J8ojyESD3Cdwhv9qJyRL",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449434,
+   "link_type": "REGULAR",
+   "name": "🌹🪻 اسلام کی تعلیمات 🪻🌹",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "I8SIgRbPvKH4MoovqfsWr6": {
    "cat": null,
    "code": "I8SIgRbPvKH4MoovqfsWr6",
-   "fails": 0,
+   "dead_since": 1797449437,
+   "fails": 1,
    "first_seen": 1796850678,
-   "last_checked": 0,
+   "last_checked": 1797449437,
    "name": null,
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "dead"
   },
   "I97aTdBTQvBBFSJLRvgoie": {
-   "cat": null,
+   "cat": "other",
    "code": "I97aTdBTQvBBFSJLRvgoie",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449440,
+   "link_type": "REGULAR",
+   "name": "🇩🇪Goethe exam Countdown⏳",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "I9GkE5XFbKQ4zrOM02cXYx": {
    "cat": "other",
@@ -5032,14 +5092,16 @@
    "suspicious": false
   },
   "IF3qlTaIofh5jr775jv9DH": {
-   "cat": null,
+   "cat": "other",
    "code": "IF3qlTaIofh5jr775jv9DH",
    "fails": 0,
    "first_seen": 1796850678,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449443,
+   "link_type": "REGULAR",
+   "name": "Y",
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "active",
+   "suspicious": true
   },
   "IHLwOL2sT0EHtRufmnCFeI": {
    "cat": "other",
@@ -5056,22 +5118,25 @@
   "IHP073PXSNXBlkIZ4iQonM": {
    "cat": null,
    "code": "IHP073PXSNXBlkIZ4iQonM",
-   "fails": 0,
+   "dead_since": 1797449446,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449446,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "IHW43EArwXM1SqX7iU5Q7i": {
-   "cat": null,
+   "cat": "other",
    "code": "IHW43EArwXM1SqX7iU5Q7i",
    "fails": 0,
    "first_seen": 1796850681,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449449,
+   "link_type": "REGULAR",
+   "name": "Alhambra Adventurers 🏰🌴",
    "source": "https://groupchatlink.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "IHYaIPom17FHQRxSlIP0Yc": {
    "cat": "other",
@@ -5088,112 +5153,128 @@
   "IHheei0cgzlJYqSa7V2M7R": {
    "cat": null,
    "code": "IHheei0cgzlJYqSa7V2M7R",
-   "fails": 0,
+   "dead_since": 1797449452,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449452,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "IIOFO3e1WFeDeMeiRfa1fI": {
    "cat": null,
    "code": "IIOFO3e1WFeDeMeiRfa1fI",
-   "fails": 0,
+   "dead_since": 1797449455,
+   "fails": 1,
    "first_seen": 1796850678,
-   "last_checked": 0,
+   "last_checked": 1797449455,
    "name": null,
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "dead"
   },
   "IJ0vSCVjsyxHV7g9MCeWxg": {
    "cat": null,
    "code": "IJ0vSCVjsyxHV7g9MCeWxg",
-   "fails": 0,
+   "dead_since": 1797449459,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449459,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "IJ25PPU5QBK5cgmbIbtKiF": {
-   "cat": null,
+   "cat": "other",
    "code": "IJ25PPU5QBK5cgmbIbtKiF",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449462,
+   "link_type": "REGULAR",
+   "name": "King 👑👑👑👑👑👑👑",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "IK8faqHD4krLjkqEpHyNHP": {
-   "cat": null,
+   "cat": "other",
    "code": "IK8faqHD4krLjkqEpHyNHP",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449465,
+   "link_type": "REGULAR",
+   "name": "'𝐀𝐇 𝐁𝐫𝐚𝐧𝐝 ✨ 𝐒𝐎𝐂𝐈𝐀𝐋 𝐒𝐡𝐨𝐩 𝟐",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "IKgmleTXRMF63ZLMWIVBcn": {
-   "cat": null,
+   "cat": "other",
    "code": "IKgmleTXRMF63ZLMWIVBcn",
    "fails": 0,
    "first_seen": 1796850672,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449468,
+   "link_type": "REGULAR",
+   "name": "Tantra & Mantra",
    "source": "https://groupwhat.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "IMRZUsCeIKT8MmBwkusm6t": {
    "cat": null,
    "code": "IMRZUsCeIKT8MmBwkusm6t",
-   "fails": 0,
+   "dead_since": 1797449471,
+   "fails": 1,
    "first_seen": 1796850678,
-   "last_checked": 0,
+   "last_checked": 1797449471,
    "name": null,
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "dead"
   },
   "INW6YiUJMWcEDREUauldsm": {
-   "cat": null,
+   "cat": "other",
    "code": "INW6YiUJMWcEDREUauldsm",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449474,
+   "link_type": "REGULAR",
+   "name": "KPSC UPDATE👍🏻",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "INkGWJ94wfYEWBVhzkiTxk": {
-   "cat": null,
+   "cat": "jobs",
    "code": "INkGWJ94wfYEWBVhzkiTxk",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449477,
+   "link_type": "REGULAR",
+   "name": "Job updates",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "IO2PXEHm79aHZCLWU8iaab": {
    "cat": null,
    "code": "IO2PXEHm79aHZCLWU8iaab",
-   "fails": 0,
+   "dead_since": 1797449481,
+   "fails": 1,
    "first_seen": 1796850678,
-   "last_checked": 0,
+   "last_checked": 1797449481,
    "name": null,
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "dead"
   },
   "ITBeGE4MPOQE5WnsCyLC9X": {
    "cat": null,
    "code": "ITBeGE4MPOQE5WnsCyLC9X",
-   "fails": 0,
+   "dead_since": 1797449484,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449484,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "ITQUNLURDiiCjTwA6T2pOm": {
    "cat": "other",
@@ -5221,32 +5302,35 @@
   "IVRFinRE2rCHWua6szmPxm": {
    "cat": null,
    "code": "IVRFinRE2rCHWua6szmPxm",
-   "fails": 0,
+   "dead_since": 1797449487,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449487,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "IXwLlqXAdfjE1pakxFF0DL": {
    "cat": null,
    "code": "IXwLlqXAdfjE1pakxFF0DL",
-   "fails": 0,
+   "dead_since": 1797449490,
+   "fails": 1,
    "first_seen": 1796850678,
-   "last_checked": 0,
+   "last_checked": 1797449490,
    "name": null,
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "dead"
   },
   "IY7kXAoOLNU9UZGaz0D5Yh": {
    "cat": null,
    "code": "IY7kXAoOLNU9UZGaz0D5Yh",
-   "fails": 0,
+   "dead_since": 1797449493,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449493,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "IZUKCfocM7Q2B8D4iU1abL": {
    "cat": null,
@@ -5262,12 +5346,13 @@
   "IaH9k2MA9TJEOPVf19IT7M": {
    "cat": null,
    "code": "IaH9k2MA9TJEOPVf19IT7M",
-   "fails": 0,
+   "dead_since": 1797449496,
+   "fails": 1,
    "first_seen": 1796850678,
-   "last_checked": 0,
+   "last_checked": 1797449496,
    "name": null,
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "dead"
   },
   "IbVMUz4r3G7BKt7BwqaAZj": {
    "cat": null,
@@ -5315,14 +5400,16 @@
    "status": "dead"
   },
   "If4td8MTU22F4Ufrh34SDy": {
-   "cat": null,
+   "cat": "other",
    "code": "If4td8MTU22F4Ufrh34SDy",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449499,
+   "link_type": "REGULAR",
+   "name": "TREND UNIT",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "IfXhCPtJvjq5hzQz5R2tXK": {
    "cat": null,
@@ -5336,14 +5423,16 @@
    "status": "dead"
   },
   "IfsvhIqqKPWHI9vyUuusuM": {
-   "cat": null,
+   "cat": "other",
    "code": "IfsvhIqqKPWHI9vyUuusuM",
    "fails": 0,
    "first_seen": 1796850678,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449502,
+   "link_type": "REGULAR",
+   "name": "Dragon Squad 12",
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "IgGB6gz1joZ0JSYYc6AJ00": {
    "cat": null,
@@ -5359,12 +5448,13 @@
   "IgcE7IWQk5RBCGQOXmaV9n": {
    "cat": null,
    "code": "IgcE7IWQk5RBCGQOXmaV9n",
-   "fails": 0,
+   "dead_since": 1797449506,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449506,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "Ihq94U9HH2H5vHKdUAqtbZ": {
    "cat": "other",
@@ -5392,62 +5482,71 @@
   "Iie9UEN8ADU6xsJmmf5JsI": {
    "cat": null,
    "code": "Iie9UEN8ADU6xsJmmf5JsI",
-   "fails": 0,
+   "dead_since": 1797449509,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449509,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "Iiv8jDdaqf38poOHGEfR42": {
-   "cat": null,
+   "cat": "other",
    "code": "Iiv8jDdaqf38poOHGEfR42",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449512,
+   "link_type": "REGULAR",
+   "name": "New Youtuber Supporter",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "IlVFTPp0PspFJ4VSR2B2Ia": {
    "cat": null,
    "code": "IlVFTPp0PspFJ4VSR2B2Ia",
-   "fails": 0,
+   "dead_since": 1797449515,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449515,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "Inelq0tusEV8IzV82V2761": {
-   "cat": null,
+   "cat": "other",
    "code": "Inelq0tusEV8IzV82V2761",
    "fails": 0,
    "first_seen": 1796850678,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449518,
+   "link_type": "REGULAR",
+   "name": "Self earning tech",
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "IoJts4A0bq89p9vT9vSavB": {
-   "cat": null,
+   "cat": "other",
    "code": "IoJts4A0bq89p9vT9vSavB",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449521,
+   "link_type": "REGULAR",
+   "name": "PUGG,MOD ] kr, global, vn,bgmi",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "IqDOnvXT0U17DJqTYaYfkH": {
    "cat": null,
    "code": "IqDOnvXT0U17DJqTYaYfkH",
-   "fails": 0,
+   "dead_since": 1797449524,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449524,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "Ir1Kj4amOTAHk4NciISsHk": {
    "cat": null,
@@ -5461,14 +5560,16 @@
    "status": "dead"
   },
   "Is8VBzT6n5j6YW5Hk3XfeG": {
-   "cat": null,
+   "cat": "other",
    "code": "Is8VBzT6n5j6YW5Hk3XfeG",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449527,
+   "link_type": "REGULAR",
+   "name": "LOOTERS ISLAND 5️⃣",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "ItI8wah3KGw1K39ZvlsNUn": {
    "cat": "other",
@@ -5483,24 +5584,28 @@
    "suspicious": false
   },
   "IwA4bUSAbZuKm4Qa6rhdiF": {
-   "cat": null,
+   "cat": "other",
    "code": "IwA4bUSAbZuKm4Qa6rhdiF",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449531,
+   "link_type": "REGULAR",
+   "name": "Free access to the internet",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "Ixi9ASYVIuv5KB2NMcsgLx": {
-   "cat": null,
+   "cat": "other",
    "code": "Ixi9ASYVIuv5KB2NMcsgLx",
    "fails": 0,
    "first_seen": 1796850678,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449534,
+   "link_type": "REGULAR",
+   "name": "👉📱( GS )",
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "IxtbAE6YXHYF0FEKZ3Sz3P": {
    "cat": null,
@@ -5525,34 +5630,39 @@
    "status": "dead"
   },
   "J1IQxmCkiVoC4qen4LPcuy": {
-   "cat": null,
+   "cat": "other",
    "code": "J1IQxmCkiVoC4qen4LPcuy",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449537,
+   "link_type": "REGULAR",
+   "name": "Facbook.or Youtuber (☆^O^☆)",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "J3pahaAQ6gA1lajAQrHllr": {
    "cat": null,
    "code": "J3pahaAQ6gA1lajAQrHllr",
-   "fails": 0,
+   "dead_since": 1797449540,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449540,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "J4LeVfgajNP6WcekOSzQMx": {
-   "cat": null,
+   "cat": "other",
    "code": "J4LeVfgajNP6WcekOSzQMx",
    "fails": 0,
    "first_seen": 1796850678,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449543,
+   "link_type": "REGULAR",
+   "name": "FREE FIRE KA ADDA 🔥",
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "J4hlHhaYL1u8g6kilvbVoM": {
    "cat": "other",
@@ -5569,72 +5679,82 @@
   "J6P4A1z6qMNIU6qFhHh5qP": {
    "cat": null,
    "code": "J6P4A1z6qMNIU6qFhHh5qP",
-   "fails": 0,
+   "dead_since": 1797449546,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449546,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "J6ePjj3xXnn66o5uhFLMGC": {
-   "cat": null,
+   "cat": "other",
    "code": "J6ePjj3xXnn66o5uhFLMGC",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449549,
+   "link_type": "REGULAR",
+   "name": "LOW PRICE ACCOUNT SALE GROUP 💯",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "J8X1MtxaSapG2qKgUHwj6u": {
    "cat": null,
    "code": "J8X1MtxaSapG2qKgUHwj6u",
-   "fails": 0,
+   "dead_since": 1797449552,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449552,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "J9LHfg8KxIgBDsgVE4rvO9": {
-   "cat": null,
+   "cat": "other",
    "code": "J9LHfg8KxIgBDsgVE4rvO9",
    "fails": 0,
    "first_seen": 1796850681,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449556,
+   "link_type": "REGULAR",
+   "name": "Ace Alliance 🎾👊",
    "source": "https://groupchatlink.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "JCm46r40Suv3pSrNZKw8Ct": {
-   "cat": null,
+   "cat": "other",
    "code": "JCm46r40Suv3pSrNZKw8Ct",
    "fails": 0,
    "first_seen": 1796850681,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449559,
+   "link_type": "REGULAR",
+   "name": "Barcelona Bliss Bunch 😊⚽",
    "source": "https://groupchatlink.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "JDHWdPvrjR326K1RX1fY3o": {
    "cat": null,
    "code": "JDHWdPvrjR326K1RX1fY3o",
-   "fails": 0,
+   "dead_since": 1797449562,
+   "fails": 1,
    "first_seen": 1796850678,
-   "last_checked": 0,
+   "last_checked": 1797449562,
    "name": null,
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "dead"
   },
   "JE9xd1CrhceK8wjUaKVgwx": {
    "cat": null,
    "code": "JE9xd1CrhceK8wjUaKVgwx",
-   "fails": 0,
+   "dead_since": 1797449565,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449565,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "JESqaQocsqFGyVcdrucXBj": {
    "cat": null,
@@ -5648,81 +5768,93 @@
    "status": "dead"
   },
   "JEadMUVHWNfIswVXgSqUxX": {
-   "cat": null,
+   "cat": "other",
    "code": "JEadMUVHWNfIswVXgSqUxX",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449568,
+   "link_type": "REGULAR",
+   "name": "𝙄𝙉𝙎𝙏𝘼𝙂𝙍𝘼𝙈 𝙇𝙄𝙆𝙀/𝙑𝙄𝙀𝙒𝙎 ✅",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "JEjiBZ3zZ6VAEUkOFI0G9o": {
-   "cat": null,
+   "cat": "other",
    "code": "JEjiBZ3zZ6VAEUkOFI0G9o",
    "fails": 0,
    "first_seen": 1796850672,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449571,
+   "link_type": "REGULAR",
+   "name": "Numerology",
    "source": "https://groupwhat.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "JF4f5QpAAF54k9hfnpp0Pm": {
    "cat": null,
    "code": "JF4f5QpAAF54k9hfnpp0Pm",
-   "fails": 0,
+   "dead_since": 1797449574,
+   "fails": 1,
    "first_seen": 1796850678,
-   "last_checked": 0,
+   "last_checked": 1797449574,
    "name": null,
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "dead"
   },
   "JGxeWHE388X1Pi8vUA6nnK": {
-   "cat": null,
+   "cat": "other",
    "code": "JGxeWHE388X1Pi8vUA6nnK",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449577,
+   "link_type": "REGULAR",
+   "name": "Nisar-e-ishq✨♥️",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "JH4CsnMZJjnGwowpoyAWaw": {
-   "cat": null,
+   "cat": "other",
    "code": "JH4CsnMZJjnGwowpoyAWaw",
    "fails": 0,
    "first_seen": 1796850678,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449580,
+   "link_type": "REGULAR",
+   "name": "DIGITAL CONNECT 🌐",
    "source": "https://whatzgrouplink.com/latest-whatsapp-group-links/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "JHrgWktwI1y3BtAeZwvu2M": {
-   "cat": null,
+   "cat": "other",
    "code": "JHrgWktwI1y3BtAeZwvu2M",
    "fails": 0,
    "first_seen": 1796850683,
-   "last_checked": 0,
-   "name": null,
+   "last_checked": 1797449583,
+   "link_type": "REGULAR",
+   "name": "𝄟≛⃝  ᶥ➳͢❤️♡🅸𝚂𝙻𝙰𝙼𝙸𝙲♡🅶𝚁𝙾𝚄𝙿♡๛⃝ ᭄ ̽❤️",
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "active",
+   "suspicious": false
   },
   "JKcQoVCYmwOBwgkbJiF3vy": {
    "cat": null,
    "code": "JKcQoVCYmwOBwgkbJiF3vy",
-   "fails": 0,
+   "dead_since": 1797449586,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449586,
    "name": null,
    "source": "https://activewalinks.com/",
-   "status": "new"
+   "status": "dead"
   },
   "JNZXJD7zGyv3Q4QXsXVs5N": {
    "cat": null,
    "code": "JNZXJD7zGyv3Q4QXsXVs5N",
-   "fails": 0,
+   "fails": 1,
    "first_seen": 1796850683,
-   "last_checked": 0,
+   "last_checked": 1797449667,
    "name": null,
    "source": "https://activewalinks.com/",
    "status": "new"
