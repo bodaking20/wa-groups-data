@@ -1,12 +1,174 @@
 {
  "counts": {
+  "clothes": 1,
   "education": 3,
-  "jobs": 7,
-  "other": 224,
+  "jobs": 8,
+  "other": 245,
   "sports": 1,
   "wholesale": 1
  },
  "groups": [
+  {
+   "cat": "other",
+   "code": "LSwHSfIhsNK7E0CWkpMM3j",
+   "first_seen": 1796850681,
+   "name": "Austin DIY Pioneers 🤠🔨",
+   "verified": 1797501337
+  },
+  {
+   "cat": "other",
+   "code": "LRtMQ7dzVI59e87dPftt8n",
+   "first_seen": 1796850683,
+   "name": "👑 𝒯𝒽𝑒 𝐵𝑒𝒶𝓊𝓉𝓎 𝑜𝒻 𝐼𝓈𝓁𝒶𝓂 👑",
+   "verified": 1797501334
+  },
+  {
+   "cat": "other",
+   "code": "LRjOLOnaX4x33uzVvxFUVI",
+   "first_seen": 1796850683,
+   "name": "मित्र परिवार 🥰",
+   "verified": 1797501330
+  },
+  {
+   "cat": "other",
+   "code": "LQPUalWllcdFUhZoqOGzkB",
+   "first_seen": 1796850681,
+   "name": "Active Living Crew 🏃‍♂️🌞",
+   "verified": 1797501327
+  },
+  {
+   "cat": "other",
+   "code": "LOlUNiz6JcMFsJ1zBeXRIH",
+   "first_seen": 1796850678,
+   "name": "Dream Team👍",
+   "verified": 1797501320
+  },
+  {
+   "cat": "other",
+   "code": "LMLsLJpTCJr97FlIrqbZjq",
+   "first_seen": 1796850672,
+   "name": "Tarot Card Reading",
+   "verified": 1797501317
+  },
+  {
+   "cat": "other",
+   "code": "LLEyFAwijkS1IFwROdATf0",
+   "first_seen": 1796850683,
+   "name": "AA-PRESENTS",
+   "verified": 1797501310
+  },
+  {
+   "cat": "other",
+   "code": "LJRxPJNU7rC8kMDPd0Ts0e",
+   "first_seen": 1796850681,
+   "name": "Ancient Avengers 🏰⚔️",
+   "verified": 1797501303
+  },
+  {
+   "cat": "other",
+   "code": "LHy6uq3V8C9FJFhVBRmtkV",
+   "first_seen": 1796850672,
+   "name": "Occult & Esoteric Sciences",
+   "verified": 1797501296
+  },
+  {
+   "cat": "other",
+   "code": "LDnIpTjQCis2Lgo4E1cO4F",
+   "first_seen": 1796850683,
+   "name": "GAME EARNING",
+   "verified": 1797501286
+  },
+  {
+   "cat": "other",
+   "code": "LBrGbHel76DKR4GbDXyuEr",
+   "first_seen": 1796850678,
+   "name": "MYFINDZO PLAN AM",
+   "verified": 1797501280
+  },
+  {
+   "cat": "other",
+   "code": "LBTf2k1ZphmDxMFAdgmxSs",
+   "first_seen": 1796850681,
+   "name": "Art Nouveau Adventurers 🏛️🎨",
+   "verified": 1797501276
+  },
+  {
+   "cat": "other",
+   "code": "L6rN8sN15lC3Q5zKHXs4lg",
+   "first_seen": 1796850683,
+   "name": "💓शायरी दिल 💓 से ✍🏻",
+   "verified": 1797501263
+  },
+  {
+   "cat": "other",
+   "code": "Kxq7yOtJl631muIDQWGjdr",
+   "first_seen": 1796850683,
+   "name": "We Need A Break 🏝️",
+   "verified": 1797501242
+  },
+  {
+   "cat": "other",
+   "code": "KutY7UlYACj0SAJWGLEy4Q",
+   "first_seen": 1796850678,
+   "name": "Hisense Promo",
+   "verified": 1797501239
+  },
+  {
+   "cat": "other",
+   "code": "Ku9dw0mYQMBIe1yqnVHSBw",
+   "first_seen": 1796850683,
+   "name": "Business to Business Linkages",
+   "verified": 1797501235
+  },
+  {
+   "cat": "clothes",
+   "code": "KqdXTgOg1hC8Ohn9pBdCvs",
+   "first_seen": 1796850683,
+   "name": "EMELDA FASHION HUB",
+   "verified": 1797501222
+  },
+  {
+   "cat": "other",
+   "code": "KpKGtOk9HOb6WFOzANuvx1",
+   "first_seen": 1796850683,
+   "name": "04 🆂🅰🅽🅰🅽 🅼🅴🅶🅰 🅲🅾🅻🅻🅴🅲🆃🅸🅾",
+   "verified": 1797501215
+  },
+  {
+   "cat": "other",
+   "code": "KmGDQtRtjBX9tSEGZia9k2",
+   "first_seen": 1796850681,
+   "name": "Action Reel Alliance 💥🎞️",
+   "verified": 1797501209
+  },
+  {
+   "cat": "other",
+   "code": "KkTr80mPKTu31XphVFvuvD",
+   "first_seen": 1796850683,
+   "name": "Join Teen patti Gold And Master call uss 8805053049",
+   "verified": 1797501202
+  },
+  {
+   "cat": "jobs",
+   "code": "KjZX8FTOqnD2LBlD7cRSMg",
+   "first_seen": 1796850683,
+   "name": "Govt job 25",
+   "verified": 1797501199
+  },
+  {
+   "cat": "other",
+   "code": "KiNG8hKmNfM59K2Xb7nmCe",
+   "first_seen": 1796850681,
+   "name": "Barcelona Budget Brigade ⚽💳",
+   "verified": 1797501195
+  },
+  {
+   "cat": "other",
+   "code": "Ki5NmD21SdzABuXAUiix3N",
+   "first_seen": 1796850672,
+   "name": "Akashik Record, Past Life Regression",
+   "verified": 1797501191
+  },
   {
    "cat": "other",
    "code": "KchUTrWi7dA3wqxn5vly5X",
@@ -1660,7 +1822,7 @@
    "verified": 1796850745
   }
  ],
- "total": 236,
- "updated": "2026-12-17T01:51:44Z",
- "version": 1797472304
+ "total": 259,
+ "updated": "2026-12-17T09:57:06Z",
+ "version": 1797501426
 }
