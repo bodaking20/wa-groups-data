@@ -1,12 +1,194 @@
 {
  "counts": {
-  "education": 2,
-  "jobs": 6,
-  "other": 200,
+  "education": 3,
+  "jobs": 7,
+  "other": 224,
   "sports": 1,
   "wholesale": 1
  },
  "groups": [
+  {
+   "cat": "other",
+   "code": "KchUTrWi7dA3wqxn5vly5X",
+   "first_seen": 1796850672,
+   "name": "Ancient Scriptures & Traditions",
+   "verified": 1797472235
+  },
+  {
+   "cat": "other",
+   "code": "KYTvoN52Fg0DD4RU94WndI",
+   "first_seen": 1796850678,
+   "name": "FF ID Sale & Top Up Trusted",
+   "verified": 1797472226
+  },
+  {
+   "cat": "other",
+   "code": "KYIPQml4mZ3HYi2yEXKAp0",
+   "first_seen": 1796850678,
+   "name": "The group no more (Empty)",
+   "verified": 1797472222
+  },
+  {
+   "cat": "other",
+   "code": "KUrBmITpAiT8kMHhiJyLym",
+   "first_seen": 1796850678,
+   "name": "Online Sales 2",
+   "verified": 1797472219
+  },
+  {
+   "cat": "other",
+   "code": "KTy1hu0WdGyHKiAxiQv9TP",
+   "first_seen": 1796850683,
+   "name": "ATH NEWS 11 & पत्रिका",
+   "verified": 1797472216
+  },
+  {
+   "cat": "other",
+   "code": "KPAQMbanUex5upqmpcP01p",
+   "first_seen": 1796850683,
+   "name": "Unique Khushbu Mahal",
+   "verified": 1797472207
+  },
+  {
+   "cat": "other",
+   "code": "KLZ27RAk70SCVpLzcENvit",
+   "first_seen": 1796850678,
+   "name": "ƒяєє ᶠᴵᴿᴱ し✿V㉫R＄ 🔥",
+   "verified": 1797472201
+  },
+  {
+   "cat": "other",
+   "code": "KDVXLQQCRBkB29HvPO07Oy",
+   "first_seen": 1796850678,
+   "name": "MagicTheme.in",
+   "verified": 1797472189
+  },
+  {
+   "cat": "jobs",
+   "code": "KC65KuCi4P3508XCiG44O0",
+   "first_seen": 1796850683,
+   "name": "Jobs In Goa",
+   "verified": 1797472183
+  },
+  {
+   "cat": "other",
+   "code": "K4sWmAFr0mr8HSymGqqzBt",
+   "first_seen": 1796850683,
+   "name": "ɪɴᴅɪᴀn ɴᴇᴡꜱ 🪷",
+   "verified": 1797472168
+  },
+  {
+   "cat": "other",
+   "code": "K0bPKwCSpFKGHnhx3VdjRA",
+   "first_seen": 1796850678,
+   "name": "Best Friend",
+   "verified": 1797472162
+  },
+  {
+   "cat": "other",
+   "code": "K0JSxZIsfTP4yu7EmPUVxy",
+   "first_seen": 1796850683,
+   "name": "Super AmaFlix Demo Group",
+   "verified": 1797472159
+  },
+  {
+   "cat": "other",
+   "code": "JzqOKDgCnSlGllHkYbeA1e",
+   "first_seen": 1796850678,
+   "name": "Movies Wala",
+   "verified": 1797472156
+  },
+  {
+   "cat": "other",
+   "code": "JxwXFWJ9VN5ITkNYefMz00",
+   "first_seen": 1796850683,
+   "name": "MonalAdventure.Com",
+   "verified": 1797472153
+  },
+  {
+   "cat": "other",
+   "code": "JwOIYNBjHJ5EtkEinMhIGE",
+   "first_seen": 1796850678,
+   "name": "Dream 11 Team✌🏏 (V10)",
+   "verified": 1797472147
+  },
+  {
+   "cat": "other",
+   "code": "JrENnFFcV5u3NhmnB3QnP2",
+   "first_seen": 1796850683,
+   "name": "All Karachi properties Sale/Purchase/Rent",
+   "verified": 1797472134
+  },
+  {
+   "cat": "other",
+   "code": "JqqWWqRNadP35yRz7rVsBx",
+   "first_seen": 1796850683,
+   "name": "𝐆𝐎𝐋𝐃 𝐏𝐑𝐎 𝐓𝐑𝐀𝐃𝐄𝐑 𝐅𝐨𝐫𝐞𝐱 & 𝐆𝐨𝐥𝐝 𝐒𝐢𝐠𝐧𝐚𝐥𝐬",
+   "verified": 1797472131
+  },
+  {
+   "cat": "other",
+   "code": "Jla62OZpSaI0zjcXs4Nx1h",
+   "first_seen": 1796850681,
+   "name": "Barbarian Battle Buddies 🪓💥",
+   "verified": 1797472125
+  },
+  {
+   "cat": "other",
+   "code": "JjSsHwGH8keBlEYeDeyYpG",
+   "first_seen": 1796850683,
+   "name": "🏀🏀⚽️💀🎊",
+   "verified": 1797472116
+  },
+  {
+   "cat": "other",
+   "code": "JjIKlvaGv3p9M8W9GG2jPI",
+   "first_seen": 1796850683,
+   "name": "Broadcast",
+   "verified": 1797472110
+  },
+  {
+   "cat": "other",
+   "code": "JimJHrN7S0K4pVctzpCr7O",
+   "first_seen": 1796850683,
+   "name": "MAHAM PUBG STORE",
+   "verified": 1797472107
+  },
+  {
+   "cat": "other",
+   "code": "Jf0rWK4GnojIohrabHt7e9",
+   "first_seen": 1796850681,
+   "name": "Atomium Adventurers ⚛️🌃",
+   "verified": 1797472101
+  },
+  {
+   "cat": "education",
+   "code": "JdtwIPtTZnc3vsyq2tLXCV",
+   "first_seen": 1796850678,
+   "name": "Education 📒📚🖊️🖋️",
+   "verified": 1797472098
+  },
+  {
+   "cat": "other",
+   "code": "JYbWOKrDENP6UsdkcXW8Wl",
+   "first_seen": 1796850681,
+   "name": "Adriatic Glow Gang 🌅✨",
+   "verified": 1797472089
+  },
+  {
+   "cat": "other",
+   "code": "JTrNXCk27FCLrCCVR2MKRg",
+   "first_seen": 1796850683,
+   "name": "NCR G. SERVICE  CLUB 🫤",
+   "verified": 1797472086
+  },
+  {
+   "cat": "other",
+   "code": "JNzqfCCxHyY2nF2ZMmb0wq",
+   "first_seen": 1796850678,
+   "name": "Rashi PG( Tezpur)",
+   "verified": 1797472080
+  },
   {
    "cat": "other",
    "code": "JHrgWktwI1y3BtAeZwvu2M",
@@ -1478,7 +1660,7 @@
    "verified": 1796850745
   }
  ],
- "total": 210,
- "updated": "2026-12-16T19:34:27Z",
- "version": 1797449667
+ "total": 236,
+ "updated": "2026-12-17T01:51:44Z",
+ "version": 1797472304
 }
